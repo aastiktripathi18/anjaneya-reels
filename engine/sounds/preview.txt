@@ -1,0 +1,16 @@
+  0.0s  bed: dawn
+ 12.8s  bed: om
+ 25.6s  bed: damru
+ 38.4s  bed: bansuri
+ 51.2s  bed: santoor
+ 64.0s  bed: rain
+ 76.8s  fx: shankh
+ 81.8s  fx: ghanta
+ 89.6s  fx: boom
+ 93.4s  fx: riser
+ 96.4s  fx: damru_roll
+ 99.2s  fx: fire
+103.0s  fx: wind
+107.3s  fx: chimes
+111.6s  fx: heartbeat
+114.8s  fx: ping
