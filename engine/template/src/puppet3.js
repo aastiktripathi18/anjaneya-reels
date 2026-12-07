@@ -2,6 +2,7 @@
 // Same leather language as puppet.js: dyed fills, ink outline, punched holes that let the lamp through.
 import { ctx, TAU, lerp, rnd } from './core/lib.js';
 import { L, P, piece, hole, holeRow, rosette, stripe, absHoles, limbP } from './puppet.js';
+import { bearHead } from './puppet2.js';
 
 export const RAM = { skin: '#3F6FB0', dhoti: '#E8B33A', border: '#B3231C', crown: 'tall', bow: true, scarf: '#C2452A' };
 export const LAX = { skin: '#E0A048', dhoti: '#D8432A', border: '#E6B03A', crown: 'short', bow: true, scarf: '#2F7A4C' };
@@ -80,7 +81,11 @@ export function humanP(look, o = {}) {
     holeRow(holes, [[-45, -330], [10, -200], [55, -60]], 24, 4.5); // janeu
     stripe(() => { ctx.beginPath(); ctx.moveTo(-60, -320); ctx.quadraticCurveTo(10, -270, 80, -300); }, look.scarf, 18);
     rosette(holes, 20, -250, 14);
-    const hb = ctx.getTransform(); ctx.save(); ctx.translate(10, -455); headH(holes, look, o, eye); ctx.restore();
+    // look.heads = n: Ravan's extra heads fan out behind the main one; look.head = 'bear': Jambavan
+    if (look.heads > 1) for (let i = look.heads - 1; i >= 1; i--) { const sd = i % 2 ? -1 : 1, k = Math.ceil(i / 2);
+      ctx.save(); ctx.translate(10 + sd * k * 70, -455 - k * 26); ctx.scale(0.82, 0.82); headH(holes, look, o, eye); ctx.restore(); }
+    if (look.head === 'bear') { ctx.save(); ctx.translate(30, -470); ctx.scale(0.72, 0.72); bearHead()(holes); ctx.restore(); }
+    else { ctx.save(); ctx.translate(10, -455); headH(holes, look, o, eye); ctx.restore(); }
     // front arm
     if (o.namaste) limbP(holes, 20, -320, [0.9, -2.2], look.skin);
     else if (o.bless) limbP(holes, 20, -320, [-0.1, -1.4], look.skin);

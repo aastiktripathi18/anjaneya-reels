@@ -38,7 +38,11 @@ function draw(t) {
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
     await loadTiming();
     buildCaptions(script);
-    const { shots, cues } = buildShots();
+    // engine v1: reel.json (+ optional src/custom.js scene functions); hand-written shots.js ignore the arguments
+    let reel = null, custom = {};
+    const rr = await fetch('reel.json', { cache: 'no-store' }); if (rr.ok) reel = await rr.json();
+    if (reel && reel.custom) custom = await import('./custom.js');
+    const { shots, cues } = buildShots(reel, custom);
     shots.sort((a, b) => a.at - b.at);
     OP._shots = shots; OP.script = script;
     OP.duration = () => T.dur;

@@ -10,13 +10,14 @@ track, any format ffmpeg reads). The music ducks under the voice.
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
 Cue types: whoosh slide pop plop gulp boing bubbles sizzle sparkle thud slam tock zip alarm  (+ gain, dur)
 """
-import json, subprocess, sys
+import json, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from scipy import signal
 from scipy.io import wavfile
 
 P = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
+SND = Path(os.environ.get('SOUNDS') or Path.home() / 'faceless-shorts/_sounds')   # beds/ + fx/
 SR = 48000
 rng = np.random.default_rng(11)
 cj = json.loads((P / 'data/cues.json').read_text())
@@ -200,7 +201,7 @@ if vf.exists():
 mus = script.get('music', 'bed')
 if isinstance(mus, list):                              # sections: [{"bed": "damru", "start": 0, "end": 43}, ...]; gaps are silence
     for sec in mus:
-        a = load_audio(Path.home() / 'faceless-shorts/_sounds/beds' / f"{sec['bed']}.wav")
+        a = load_audio(SND / 'beds' / f"{sec['bed']}.wav")
         a *= db(sec.get('level', -32 if voice is not None else -24)) / (np.sqrt(np.mean(a ** 2)) + 1e-12)
         i0, i1 = int(sec['start'] * SR), min(N, int(sec.get('end', DUR) * SR)); n = i1 - i0
         if n <= 0: continue
@@ -214,7 +215,7 @@ if isinstance(mus, list):                              # sections: [{"bed": "dam
         mix[i0:i1] += seg_
     mus = 'sections'
 if mus and mus not in ('none', 'sections'):
-    LIB = Path.home() / 'faceless-shorts/_sounds/beds' / f'{mus}.wav'
+    LIB = SND / 'beds' / f'{mus}.wav'
     if LIB.exists():                                   # library bed (dawn, om, damru, bansuri, santoor, rain): stereo, looped
         a = load_audio(LIB); reps = int(np.ceil(N / len(a))) + 1; a = np.concatenate([a] * reps)[:N]
         fo = int(1.8 * SR); a[-fo:] *= np.linspace(1, 0, fo)[:, None]
@@ -236,7 +237,7 @@ if mus and mus not in ('none', 'sections'):
         mix += m
 # effects
 for c in cj['cues']:
-    LF = Path.home() / 'faceless-shorts/_sounds/fx' / f"{c['type']}.wav"
+    LF = SND / 'fx' / f"{c['type']}.wav"
     if c['type'] not in FX and LF.exists():           # library effect: shankh, ghanta, boom, riser, damru_roll, fire, wind, chimes, heartbeat
         x = load_audio(LF) * db(LIBFX.get(c['type'], -16)) * c.get('gain', 1.0)
         i = int(c['t'] * SR); n = min(len(x), N - i)

@@ -80,10 +80,22 @@ export function hanumanP(o = {}) {
     const cy = crouch * 90;
     // tail (behind)
     const sw = Math.sin(t * 1.6) * 25;
+    // tail: o.tail = length (1 = normal; >1 grows and coils), o.wrap = 0..1 cloth wrapped along it, o.fire = 0..1 flames
+    const tk = o.tail ?? 1, tx0 = -70, ty0 = -10 + cy;
+    const TP = (x, y) => [tx0 + (x - tx0) * tk, ty0 + (y - ty0) * Math.min(tk, 1.35)];
+    const c1 = TP(-260, 10), c2 = TP(-330 + sw, -260), e1 = TP(-240 + sw, -420), c3 = TP(-200, -480), c4 = TP(-130 + sw, -450), e2 = TP(-160 + sw, -400);
     ctx.save(); ctx.lineCap = 'round';
-    const tail = () => { ctx.beginPath(); ctx.moveTo(-70, -10 + cy); ctx.bezierCurveTo(-260, 10, -330 + sw, -260, -240 + sw, -420); ctx.bezierCurveTo(-200, -480, -130 + sw, -450, -160 + sw, -400); };
+    const tail = () => { ctx.beginPath(); ctx.moveTo(tx0, ty0); ctx.bezierCurveTo(...c1, ...c2, ...e1); ctx.bezierCurveTo(...c3, ...c4, ...e2); };
     tail(); ctx.strokeStyle = L.ink; ctx.lineWidth = 46; ctx.stroke(); tail(); ctx.strokeStyle = L.body; ctx.lineWidth = 34; ctx.stroke(); ctx.restore();
-    [[-150, 0], [-250, -90], [-300 + sw * 0.5, -220], [-270 + sw, -340], [-200 + sw, -420]].forEach(([x, y]) => hole(holes, x, y + cy * 0.3, 5));
+    const bz = (p0, a, b, p1, u) => [0, 1].map((k) => (1 - u) ** 3 * p0[k] + 3 * (1 - u) ** 2 * u * a[k] + 3 * (1 - u) * u * u * b[k] + u ** 3 * p1[k]);
+    const tailPt = (u) => (u < 0.75 ? bz([tx0, ty0], c1, c2, e1, u / 0.75) : bz(e1, c3, c4, e2, (u - 0.75) / 0.25));
+    [0.15, 0.35, 0.55, 0.72, 0.9].forEach((u) => { const [x, y] = tailPt(u); hole(holes, x, y, 5); });
+    if (o.wrap > 0) for (let i = 0; i < Math.round(22 * o.wrap); i++) { const [x, y] = tailPt(0.12 + i * 0.04); if (i * 0.04 > 0.88) break;
+      ctx.fillStyle = '#E8D8B0'; ctx.strokeStyle = L.ink; ctx.lineWidth = 4; ctx.beginPath(); ctx.ellipse(x, y, 30, 15, 0.6 + i * 0.3, 0, TAU); ctx.fill(); ctx.stroke(); }
+    if (o.fire > 0) for (let i = 0; i < 7; i++) { const u = 0.55 + i * 0.065; if (u > 1) break; const [x, y] = tailPt(u), f = o.fire * (0.75 + 0.25 * Math.sin(t * (10 + i) + i * 2)), hh = 90 * f * (0.6 + 0.4 * (i / 6)), sway = Math.sin(t * 6 + i) * 12;
+      ctx.fillStyle = '#7A1A08'; ctx.beginPath(); ctx.moveTo(x - 34, y); ctx.quadraticCurveTo(x - 30 + sway, y - hh * 0.8, x + sway, y - hh * 1.3); ctx.quadraticCurveTo(x + 30 + sway, y - hh * 0.8, x + 34, y); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = L.hole; ctx.beginPath(); ctx.moveTo(x - 20, y); ctx.quadraticCurveTo(x - 18 + sway, y - hh * 0.7, x + sway, y - hh * 1.1); ctx.quadraticCurveTo(x + 18 + sway, y - hh * 0.7, x + 20, y); ctx.closePath(); ctx.fill();
+      holes.push([x, y - hh * 0.4, 34, 1.8 * o.fire, ctx.getTransform()]); }
     // back arm
     limbP(holes, -40, -320 + cy, armB, L.bodyD);
     if (sit > 0.5) {

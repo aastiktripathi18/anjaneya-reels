@@ -41,6 +41,10 @@ wv = wave.open(sys.argv[2], 'rb'); raw = wv.readframes(wv.getnframes())
 d.start_utt(); d.process_raw(raw, full_utt=True); d.end_utt()
 segs = [(s.word, s.start_frame/100, (s.end_frame+1)/100) for s in d.seg() if s.word.startswith('hw')]
 print(len(segs), len(words))
+if 0 < len(segs) < len(words):   # the decoder sometimes drops trailing words: share the last segment among them
+    miss = len(words) - len(segs) + 1; w0, s0, e0 = segs[-1]; step = (e0 - s0) / miss
+    print(f'WARNING: {miss - 1} trailing word(s) not aligned; split the last segment')
+    segs = segs[:-1] + [(w0, s0 + i * step, s0 + (i + 1) * step) for i in range(miss)]
 out = [{'w': o, 'c': c, 's': round(s,2), 'e': round(e,2)} for (o, c), (_, s, e) in zip(words, segs)]
 json.dump(out, open(sys.argv[3], 'w'), ensure_ascii=False, indent=0)
 for o in out: print(f"{o['s']:6.2f} {o['e']:6.2f} {o['w']}  {' '.join(g2p(o['c']))}")
