@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Anjaneya promo</title>
+<style>
+@font-face { font-family: 'Jakarta'; font-weight: 700; src: url('fonts/PlusJakartaSans-700.ttf'); }
+@font-face { font-family: 'Jakarta'; font-weight: 600; src: url('fonts/PlusJakartaSans-600.ttf'); }
+@font-face { font-family: 'Literata'; font-weight: 600; src: url('fonts/Literata-600.ttf'); }
+@font-face { font-family: 'Literata'; font-style: italic; font-weight: 400; src: url('fonts/Literata-400italic.ttf'); }
+@font-face { font-family: 'Kalam'; font-weight: 700; src: url('fonts/Kalam-700.ttf'); }
+@font-face { font-family: 'Yatra'; src: url('fonts/YatraOne-400.ttf'); }
+@font-face { font-family: 'NotoDeva'; font-weight: 700; src: url('fonts/NotoSerifDevanagari-700.ttf'); }
+html, body { margin: 0; background: #111; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; height: 100vh; width: auto; max-width: 100vw; object-fit: contain; }
+body.capture canvas { height: auto; width: auto; }
+#play { position: fixed; font: 700 28px Jakarta, sans-serif; padding: 18px 36px; border: 0; border-radius: 40px; background: #E9C349; color: #341000; cursor: pointer; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<button id="play" hidden>▶ PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script type="module" src="src/main.js"></script>
+</body></html>
