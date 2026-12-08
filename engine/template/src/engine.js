@@ -7,6 +7,7 @@ import { screen, puppet, rod, hanumanP, moonP, waves, lankaP, rockP } from './pu
 import { humanP, mountainP, RAM, LAX, MANAV, KRISHNA, ARJUNA, RISHI, BRAHMIN } from './puppet3.js';
 import { bearHead, armyRow, sitaP, ashokaTree, palaceP, diyaP, cloudP } from './puppet2.js';
 import { appear, popIn, txt } from './kit2.js';
+import { IMG } from './core/brand.js';
 import { bob, tag, leatherText, lightWords, ground, glowAt, redWash, strike, phoneP, cotP, blanketP, sunP, chainP, potP, treeP, birdP, stairsP, keyP, windStreaks, outro } from './chh.js';
 import { fireP, balanceP, panAt, newsP, plateP, bagP, bubbleP, ropeP, trophyP, pathP, clockP, heartP, yogiP } from './props.js';
 
@@ -80,7 +81,7 @@ export const PROPS = {
   waves: (it, T, t) => waves(Math.sin(t * 1.2) * 20, it.col), lanka: () => lankaP(), rock: () => rockP(), mountain: () => mountainP(),
   army: (it) => armyRow(it.n ?? 9), sita: (it, T, t) => sitaP({ t, bow: it.bowK ?? 0.4 }), ashoka: () => ashokaTree(),
   palace: (it, T) => palaceP({ seed: it.seed ?? 1, lit: V(it.lit ?? 1, T), w: it.w ?? 300, h: it.h ?? 520 }), diya: (it, T, t) => diyaP(V(it.flame ?? 1, T), t), cloud: (it) => cloudP(it.seed ?? 3),
-  fire: (it, T, t) => fireP(t, { w: it.w ?? 600, h: it.h ?? 260, n: it.n ?? 9, k: V(it.k ?? 1, T) }),
+  fire: (it, T, t) => fireP(t, { w: V(it.w ?? 600, T), h: V(it.h ?? 260, T), n: it.n ?? 9, k: V(it.k ?? 1, T) }),
   balance: (it, T, t) => balanceP(V(it.tilt ?? 0, T), it.left && make(it.left, T, t), it.right && make(it.right, T, t), it.left?.s ?? 0.5, it.right?.s ?? 0.5), news: () => newsP(), plate: (it) => plateP(it.full ?? 1), bag: () => bagP(), bubble: (it) => bubbleP(it.dots ?? 3),
   rope: (it, T) => ropeP(V(it.k ?? 1, T), it.w ?? 120), trophy: () => trophyP(), path: (it) => pathP(it.shiny ? 1 : 0, it), clock: (it, T, t) => clockP(t * (it.spin ?? 2)), heart: () => heartP(),
 };
@@ -122,6 +123,35 @@ function drawText(x, T) {
   if (k <= 0) return;
   leatherText(x.t, x.x ?? 540, x.y ?? 470, k, x.size ?? 110, x.col);
   if (x.glow !== false) glowAt(x.x ?? 540, x.y ?? 470, (x.size ?? 110) * 4, 0.3 * k);
+}
+
+// big hook banner: readable on mute in the first 2 s. h: {t: "line1\nline2", y, size, out, red}
+function drawHook(h, T, t, first) {
+  const k = (first && h.at == null ? 1 : popIn(T, A(h.at ?? 0) - 0.05, 0.4)) * (h.out != null ? 1 - appear(T, A(h.out) - 0.1, 0.35) : 1);
+  if (k <= 0) return;
+  const lines = String(h.t).split('\n'), size = h.size ?? 92, lh = size * 1.28, y = h.y ?? 420, pad = size * 0.55;
+  ctx.save(); ctx.font = `800 ${size}px NotoDeva`; const w = Math.min(1020, Math.max(...lines.map((l) => ctx.measureText(l).width)) + pad * 2);
+  const hgt = lines.length * lh + pad * 0.9, sc = Math.min(1, 1020 / w) * (0.94 + 0.06 * k);
+  ctx.translate(540, y + Math.sin(t * 1.6) * 3); ctx.rotate(-0.012); ctx.scale(sc, sc); ctx.globalAlpha = clamp(k);
+  ctx.fillStyle = 'rgba(20,8,2,0.35)'; ctx.beginPath(); ctx.roundRect(-w / 2 + 8, -hgt / 2 + 12, w, hgt, 26); ctx.fill();
+  ctx.fillStyle = h.red ? '#F2C9B8' : '#F6E6C2'; ctx.strokeStyle = '#3B1A08'; ctx.lineWidth = 6; ctx.beginPath(); ctx.roundRect(-w / 2, -hgt / 2, w, hgt, 26); ctx.fill(); ctx.stroke();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = h.red ? '#7A1408' : '#2A0E00';
+  lines.forEach((l, i) => ctx.fillText(l, 0, (i - (lines.length - 1) / 2) * lh + size * 0.06));
+  ctx.restore();
+}
+
+// one-line outro (v6): "<book>… अंजनेय ऐप में… App Store और Play Store पर।" — icon + name, then both store tags
+function outroOne(add, cue, li, sub) {
+  const a = TM.lines[li].start - 0.15, AJ = A(`अंजनेय@${li}`), AP = A(`App@${li}`), PL = (() => { try { return A(`Play@${li}`); } catch { return AP + 0.6; } })();
+  add({ id: 'OUT', at: a, note: 'outro: icon + अंजनेय + App Store / Play Store', zoom: 0, punch: 0, cam: [540, 960], draw(lt, d, t) {
+    const T = t; screen(t, { lamps: 1 });
+    const p = popIn(T, a + 0.1, 0.45); if (p > 0) { ctx.save(); ctx.translate(540, 640); ctx.scale(p, p); ctx.globalCompositeOperation = 'multiply'; ctx.beginPath(); ctx.roundRect(-160, -160, 320, 320, 76); ctx.clip(); ctx.drawImage(IMG.icon, -160, -160, 320, 320); ctx.restore(); }
+    tag(sub, 540, 360, popIn(T, a + 0.05, 0.4), t, -0.02, 48);
+    leatherText('अंजनेय', 540, 940, appear(T, AJ - 0.2, 0.35), 130);
+    tag('App Store', 330, 1180, popIn(T, AP - 0.1, 0.4), t, -0.04, 58);
+    tag('Play Store', 750, 1210, popIn(T, PL - 0.1, 0.4), t, 0.04, 58);
+  } });
+  cue(AJ, 'shimmer', { gain: 0.5 }); cue(AP, 'pop', { gain: 0.6 }); cue(PL, 'pop', { gain: 0.6 }); cue(PL + 0.5, 'bell', { gain: 0.5 });
 }
 
 // ---------------------------------------------------------------- scene templates
@@ -229,6 +259,7 @@ export function buildShots(reel, custom = {}) {
       tpl.post && tpl.post(T, t);
       texts.forEach((x) => drawText(x, T));
       tags.forEach((g, i) => drawTag(g, T, t, i));
+      if (sh.hook) drawHook(sh.hook, T, t, idx === 0);
       ctx.restore();
     } });
     addCues(tpl.cues); addCues(sh.cues);
@@ -236,8 +267,11 @@ export function buildShots(reel, custom = {}) {
   });
   addCues(reel.cues);
   // outro: line with "अंजनेय" + line with "App"
-  const lines = TM.lines.map((l) => l.text), li1 = lines.findIndex((l) => l.includes('अंजनेय')), li2 = lines.findIndex((l, i) => i > li1 && l.includes('App'));
-  if (li1 >= 0 && li2 >= 0 && reel.outro !== false) outro(add, cue, li1, li2, (reel.outro && reel.outro.sub) || 'हर श्लोक, अर्थ के साथ');
+  const lines = TM.lines.map((l) => l.text), li1 = lines.findIndex((l) => l.includes('अंजनेय')), li2 = li1 < 0 ? -1 : lines.findIndex((l, i) => i > li1 && l.includes('App'));
+  if (reel.outro !== false && li1 >= 0) {
+    const sub = (reel.outro && reel.outro.sub) || 'हर श्लोक, अर्थ के साथ';
+    if (li2 >= 0) outro(add, cue, li1, li2, sub); else if (lines[li1].includes('App')) outroOne(add, cue, li1, sub);
+  }
   return { shots: S, cues: CUES };
 }
 const API = { A, V, ctx, screen, puppet, rod, tag, leatherText, glowAt, redWash, appear, popIn, ease, bob, PROPS, LOOKS, drawItem };

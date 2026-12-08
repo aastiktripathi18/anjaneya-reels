@@ -1,0 +1,72 @@
+{
+ "name": "chinta", "title": "रात 2 बजे दिमाग़ बंद नहीं होता?",
+ "outro": { "sub": "अष्टावक्र गीता" }, "outro_pad": 0.8, "cover": 1.2,
+ "music": [{ "bed": "bansuri", "start": 0, "fade_in": 0.6 }],
+ "cues": [[0.05, "heartbeat", 0.35]],
+ "shots": [
+  { "line": 0, "note": "hook: man awake on his cot at 2 AM, thought-bubbles multiply", "lamps": 0.55, "tint": 0.35,
+    "hook": { "t": "रात 2 बजे…\nदिमाग़ बंद नहीं होता?", "y": 380, "size": 92, "out": "L1-0.1" },
+    "cast": [
+     { "p": "moon", "x": 900, "y": 700, "s": 0.55, "glow": 0.6, "bob": 3 },
+     { "p": "clock", "x": 170, "y": 840, "s": 0.6, "spin": 0.5, "glow": 0.6 },
+     { "p": "cot", "x": 540, "y": 1620, "s": 0.85, "glow": 0.3, "bob": 0 },
+     { "p": "man", "x": 580, "y": 1545, "s": 0.6, "rot": -1.5708, "pose": { "eye": 1 }, "glow": 0.5, "bob": 0 },
+     { "p": "blanket", "x": 620, "y": 1580, "s": 0.85, "glow": 0.3, "bob": 0 },
+     { "p": "bubble", "x": 300, "y": 1240, "s": 0.55, "in": "बात@0", "enter": "pop", "glow": 0.6 },
+     { "p": "bubble", "x": 560, "y": 1100, "s": 0.7, "in": "सौवीं@0", "enter": "pop", "glow": 0.6 },
+     { "p": "bubble", "x": 820, "y": 1220, "s": 0.55, "in": "चला@0", "enter": "pop", "glow": 0.6 }
+    ],
+    "cues": [["बात@0", "pop", 0.4], ["सौवीं@0", "pop", 0.45], ["चला@0", "pop", 0.5]] },
+  { "line": 1, "note": "fears of what never happened: a dark cloud swells over him", "lamps": 0.5, "tint": 0.35, "red": [[0, 0], ["डर@1", 0.5, 0.5]],
+    "cast": [
+     { "p": "cloud", "x": 560, "y": 1180, "s": [[0, 0.5], ["डर@1", 1.0, 0.8]], "alpha": 0.85, "glow": 0, "bob": 6 },
+     { "p": "cot", "x": 540, "y": 1620, "s": 0.85, "glow": 0.3, "bob": 0 },
+     { "p": "man", "x": 580, "y": 1545, "s": 0.6, "rot": -1.5708, "pose": { "eye": 1 }, "glow": 0.4, "bob": 0 },
+     { "p": "blanket", "x": 620, "y": 1580, "s": 0.85, "glow": 0.3, "bob": 0 }
+    ],
+    "tags": [
+     { "t": "जो हुआ नहीं…", "at": "हुआ@1", "x": 300, "y": 420, "size": 58 },
+     { "t": "जो होगा भी नहीं…", "at": "होगा@1", "x": 760, "y": 560, "size": 54 },
+     { "t": "उसी का डर", "at": "डर@1", "y": 760, "size": 72, "red": true }
+    ] },
+  { "line": 2, "scene": "verse", "skip": 3, "rows": [["चिन्तया", "जायते", "दुःखं"], ["नान्यथेहेति", "निश्चयी"]], "who": "rishi", "y0": 560, "size": 96, "gap": 170,
+    "tags": [{ "t": "अष्टावक्र गीता", "at": "L2", "y": 380, "size": 46 }] },
+  { "line": 3, "note": "not the situation (rock, struck) — the worry (cloud)", "lamps": 0.85,
+    "cast": [
+     { "p": "rock", "x": 280, "y": 1460, "s": 0.7, "glow": 0.4, "in": "हालात@3", "enter": "pop" },
+     { "p": "cloud", "x": 790, "y": 1300, "s": 0.6, "alpha": 0.9, "glow": 0, "in": "चिंता@3", "enter": "pop", "bob": 6 }
+    ],
+    "tags": [
+     { "t": "दुख कहाँ से?", "at": "दुख@3", "y": 420, "size": 62 },
+     { "t": "हालात से", "at": "हालात@3", "x": 280, "y": 900, "size": 58, "strike": "नहीं@3" },
+     { "t": "चिंता से", "at": "चिंता@3", "x": 790, "y": 900, "size": 66, "red": true }
+    ],
+    "cues": [["नहीं@3", "tock", 0.5]] },
+  { "line": 4, "note": "the situation comes once; worry brings it back every night — a row of moons", "lamps": 0.6, "tint": 0.3,
+    "cast": [
+     { "p": "rock", "x": 540, "y": 1700, "s": 0.55, "glow": 0.4 },
+     { "p": "moon", "x": 150, "y": 1150, "s": 0.38, "glow": 0.6, "in": "चिंता@4", "enter": "pop", "bob": 2 },
+     { "p": "moon", "x": 345, "y": 1110, "s": 0.38, "glow": 0.6, "in": "हर@4", "enter": "pop", "bob": 2 },
+     { "p": "moon", "x": 540, "y": 1090, "s": 0.38, "glow": 0.6, "in": "रात@4", "enter": "pop", "bob": 2 },
+     { "p": "moon", "x": 735, "y": 1110, "s": 0.38, "glow": 0.6, "in": "दोबारा@4", "enter": "pop", "bob": 2 },
+     { "p": "moon", "x": 930, "y": 1150, "s": 0.38, "glow": 0.6, "in": "लाती@4", "enter": "pop", "bob": 2 }
+    ],
+    "tags": [
+     { "t": "हालात: एक बार", "at": "एक@4", "y": 420, "size": 60 },
+     { "t": "चिंता: हर रात… दोबारा", "at": "चिंता@4", "y": 600, "size": 58, "red": true }
+    ],
+    "cues": [["हर@4", "tock", 0.3], ["रात@4", "tock", 0.3], ["दोबारा@4", "tock", 0.3], ["लाती@4", "tock", 0.3]] },
+  { "line": 5, "note": "share CTA: the man sends it on his phone", "lamps": 0.8,
+    "cast": [
+     { "p": "moon", "x": 880, "y": 820, "s": 0.5, "glow": 0.6 },
+     { "p": "man", "x": 420, "y": 1520, "s": 0.7, "pose": { "armF": [0.3, -1.6] }, "glow": 0.6, "rod": true },
+     { "p": "phone", "x": 572, "y": 1230, "s": 0.55, "rot": -0.25, "glow": 1.1 }
+    ],
+    "fx": [{ "type": "glow", "x": 570, "y": 1220, "r": 320, "a": 0.5, "col": "200,230,255" }],
+    "tags": [
+     { "t": "जिसे आज रात ये सुनना चाहिए…", "at": "L5", "y": 420, "size": 54 },
+     { "t": "उसे भेज दीजिए 📲", "at": "भेज@5", "y": 620, "size": 72 }
+    ],
+    "cues": [["भेज@5", "whoosh", 0.45]] }
+ ]
+}
