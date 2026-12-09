@@ -150,6 +150,7 @@ function outroOne(add, cue, li, sub) {
     leatherText('अंजनेय', 540, 940, appear(T, AJ - 0.2, 0.35), 130);
     tag('App Store', 330, 1180, popIn(T, AP - 0.1, 0.4), t, -0.04, 58);
     tag('Play Store', 750, 1210, popIn(T, PL - 0.1, 0.4), t, 0.04, 58);
+    tag('फ़ॉलो करें 🙏 रोज़ एक नई रील', 540, 1440, popIn(T, PL + 0.25, 0.4), t, -0.02, 50);
   } });
   cue(AJ, 'shimmer', { gain: 0.5 }); cue(AP, 'pop', { gain: 0.6 }); cue(PL, 'pop', { gain: 0.6 }); cue(PL + 0.5, 'bell', { gain: 0.5 });
 }
