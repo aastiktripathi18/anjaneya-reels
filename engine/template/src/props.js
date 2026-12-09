@@ -130,3 +130,31 @@ export function yogiP(skin = '#E8B482', cloth = '#E88A2A', eye = 1) {
     ctx.strokeStyle = '#FFF4D8'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(40, -462); ctx.lineTo(70, -464); ctx.moveTo(40, -452); ctx.lineTo(70, -454); ctx.stroke();
   };
 }
+
+// Surasa: a serpent head with jaws opening to the LEFT; origin = jaw hinge. open 0..1
+export function surasaP(open = 0.6) {
+  return (holes) => {
+    const base = ctx.getTransform(), a = 0.12 + 0.5 * clamp(open);
+    piece(() => { ctx.beginPath(); ctx.moveTo(60, -70); ctx.bezierCurveTo(270, -10, 220, 300, 400, 440); ctx.lineTo(480, 400); ctx.bezierCurveTo(330, 270, 360, -30, 130, -140); ctx.closePath(); }, '#2F6A4C', 6);
+    holeRow(holes, [[160, -50], [270, 150], [400, 380]], 22, 4);
+    ctx.save(); ctx.rotate(a * 0.6);
+    piece(() => { ctx.beginPath(); ctx.moveTo(30, 0); ctx.lineTo(-400, 18); ctx.quadraticCurveTo(-430, 50, -380, 74); ctx.lineTo(-40, 130); ctx.quadraticCurveTo(90, 120, 110, 40); ctx.closePath(); }, '#24503A', 6);
+    for (let i = 0; i < 6; i++) { const x = -70 - i * 52; ctx.fillStyle = '#F3E2BE'; ctx.beginPath(); ctx.moveTo(x, 16); ctx.lineTo(x - 20, 16); ctx.lineTo(x - 10, -22); ctx.closePath(); ctx.fill(); }
+    ctx.restore();
+    ctx.save(); ctx.rotate(-a);
+    piece(() => { ctx.beginPath(); ctx.moveTo(40, 0); ctx.lineTo(-420, -26); ctx.quadraticCurveTo(-450, -62, -400, -92); ctx.lineTo(-60, -210); ctx.quadraticCurveTo(90, -230, 130, -80); ctx.closePath(); }, '#2F6A4C', 6);
+    for (let i = 0; i < 7; i++) { const x = -60 - i * 50; ctx.fillStyle = '#F3E2BE'; ctx.beginPath(); ctx.moveTo(x, -16); ctx.lineTo(x - 20, -16); ctx.lineTo(x - 10, 24); ctx.closePath(); ctx.fill(); }
+    ctx.fillStyle = '#B3231C'; ctx.beginPath(); ctx.ellipse(-60, -150, 26, 18, 0, 0, TAU); ctx.fill(); hole(holes, -60, -150, 10, 1.8);
+    ctx.restore();
+    absHoles(holes, base);
+  };
+}
+// a small boat on the water line (origin = waterline centre)
+export function boatP() {
+  return (holes) => {
+    piece(() => { ctx.beginPath(); ctx.moveTo(-270, -70); ctx.lineTo(270, -70); ctx.quadraticCurveTo(230, 30, 150, 40); ctx.lineTo(-150, 40); ctx.quadraticCurveTo(-230, 30, -270, -70); ctx.closePath(); }, '#7A4A22', 6);
+    holeRow(holes, [[-210, -30], [210, -30]], 42, 5);
+    stripe(() => P([[0, -70], [0, -440]]), '#4A2A12', 12);
+    piece(() => P([[12, -420], [210, -130], [12, -110]]), '#E8D8B0', 5); rosette(holes, 80, -210, 14);
+  };
+}

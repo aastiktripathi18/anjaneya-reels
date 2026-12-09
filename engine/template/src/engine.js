@@ -9,7 +9,7 @@ import { bearHead, armyRow, sitaP, ashokaTree, palaceP, diyaP, cloudP } from './
 import { appear, popIn, txt } from './kit2.js';
 import { IMG } from './core/brand.js';
 import { bob, tag, leatherText, lightWords, ground, glowAt, redWash, strike, phoneP, cotP, blanketP, sunP, chainP, potP, treeP, birdP, stairsP, keyP, windStreaks, outro } from './chh.js';
-import { fireP, balanceP, panAt, newsP, plateP, bagP, bubbleP, ropeP, trophyP, pathP, clockP, heartP, yogiP } from './props.js';
+import { fireP, balanceP, panAt, newsP, plateP, bagP, bubbleP, ropeP, trophyP, pathP, clockP, heartP, yogiP, surasaP, boatP } from './props.js';
 
 // ---------------------------------------------------------------- time anchors
 // number · "L3" (line 3 start) · "L3e" (line 3 end) · "word@3" (word in line 3) · "word@3#1" (2nd match) · ">word@3" (word end)
@@ -84,6 +84,7 @@ export const PROPS = {
   fire: (it, T, t) => fireP(t, { w: V(it.w ?? 600, T), h: V(it.h ?? 260, T), n: it.n ?? 9, k: V(it.k ?? 1, T) }),
   balance: (it, T, t) => balanceP(V(it.tilt ?? 0, T), it.left && make(it.left, T, t), it.right && make(it.right, T, t), it.left?.s ?? 0.5, it.right?.s ?? 0.5), news: () => newsP(), plate: (it) => plateP(it.full ?? 1), bag: () => bagP(), bubble: (it) => bubbleP(it.dots ?? 3),
   rope: (it, T) => ropeP(V(it.k ?? 1, T), it.w ?? 120), trophy: () => trophyP(), path: (it) => pathP(it.shiny ? 1 : 0, it), clock: (it, T, t) => clockP(t * (it.spin ?? 2)), heart: () => heartP(),
+  surasa: (it, T) => surasaP(V(it.open ?? 0.6, T)), boat: () => boatP(),
 };
 function make(it, T, t) {
   const p = poseOf(it, T, t);

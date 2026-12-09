@@ -21,3 +21,5 @@ neend / aankh / andhera (IG+FB 16–18 Dec) were replaced by log / gussa / irshy
 - dar: "जय हनुमान" → **जय हनुमान 🙏🚩**
 - gussa / chinta: anyone describing real distress (panic, can't sleep for weeks, family conflict, feeling hopeless) →
   **ask Aastik first**; never give medical advice in a reply.
+
+See also **v7/captions.md** for the 23–29 Dec reels (parinam, santosh, waqt, galti, maafi, bahas) — same rules plus a few per-reel replies.
