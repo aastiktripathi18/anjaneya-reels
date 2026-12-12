@@ -59,3 +59,10 @@ Production runs then only write the JSON + look at one contact sheet.
 - Metricool brand 8570708 (Instagram anjaneya.app, Facebook page, YouTube channel) via the Metricool connector.
 - Gemini key lives only on the Mac in `~/Downloads/reel-voice/gemini-key.txt` (never commit it).
 - Mac shell can reach `generativelanguage.googleapis.com` (allow-listed 4 Dec).
+
+## Voice check (since 12 Dec 2026)
+Gemini TTS sometimes mispronounces words (दिन → "दुन" in tulna; Sanskrit compounds in gussa, irshya, adhura, chinta, waqt; मेघनाद → मेघनाथ in poonch).
+Every new voice goes through `mac/audit_voice.py NAME` with gemini-pro-latest **and** gemini-3.8-flash before it is aligned.
+Re-take until both are clean. What helps: no style prefix in the TTS text (it gets read out), anusvara written as म् with
+pauses (त्रिविधम्… नरकस्येदम्… द्वारम्), and simply re-generating 2–4 takes. Old takes are in `reel-voice/old-voices/`.
+Never re-post an old or weak reel — only reels from the current engine whose voice passed this check.
