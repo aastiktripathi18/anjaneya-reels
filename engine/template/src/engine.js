@@ -92,6 +92,7 @@ function make(it, T, t) {
   const look = LOOKS[it.p]; if (!look) throw new Error(`unknown puppet "${it.p}" (looks: ${Object.keys(LOOKS)} · props: ${Object.keys(PROPS)})`);
   return humanP({ ...look, ...(it.look || {}) }, p);
 }
+let V2 = false;   // style v2 (Dec 2026): moving camera, kinetic hook, swaying puppets, atmosphere
 // one cast member. it: {p, x, y, s, rot, flip, blur, alpha, glow, in, out, enter: fade|rise|pop|grow|none, arc, pose, walk, rod, bob, halo, shake}
 function drawItem(it, T, t, cues) {
   const kin = it.in != null ? clamp((T - (A(it.in) - 0.12)) / (it.inDur ?? 0.5)) : 1, kout = it.out != null ? 1 - appear(T, A(it.out) - 0.1, it.outDur ?? 0.45) : 1;
@@ -107,7 +108,9 @@ function drawItem(it, T, t, cues) {
   const b = it.bob === 0 || it.bob === false ? 0 : bob(t, it.bob ?? 5, 1.3, x * 0.013);
   let sx = 0, sy = 0; for (const a of it.shake || []) { const d = T - A(a); if (d > 0 && d < 0.45) { sx += Math.sin(d * 70) * 14 * (1 - d / 0.45); sy += Math.cos(d * 53) * 8 * (1 - d / 0.45); } }
   if (it.halo) glowAt(x, y + (it.halo.dy ?? -300) * s, (it.halo.r ?? 420) * s, V(it.halo.a ?? 0.5, T) * alpha, it.halo.col);
-  puppet(make(it, T, t), { x: x + sx, y: y + dy + b + sy, s: s * sc, rot: V(it.rot ?? 0, T), blur, alpha, glow: V(it.glow ?? 0.5, T), flip: !!V(it.flip ?? false, T) });
+  let rot = V(it.rot ?? 0, T);
+  if (V2 && it.bob !== 0 && it.bob !== false && it.sway !== false) { rot += 0.016 * Math.sin(t * 0.85 + x * 0.011); s *= 1 + 0.012 * Math.sin(t * 0.6 + x * 0.007); }
+  puppet(make(it, T, t), { x: x + sx, y: y + dy + b + sy, s: s * sc, rot, blur, alpha, glow: V(it.glow ?? 0.5, T), flip: !!V(it.flip ?? false, T) });
   if (it.rod) rod(x + 20 * s, y - 300 * s + dy, x + 60);
 }
 
@@ -127,7 +130,13 @@ function drawText(x, T) {
 }
 
 // big hook banner: readable on mute in the first 2 s. h: {t: "line1\nline2", y, size, out, red}
+function hookTimes(h) {
+  const lines = String(h.t).split('\n'), t0 = h.at != null ? A(h.at) : 0.05, t1 = h.out != null ? A(h.out) : t0 + 2.4;
+  const stg = Math.min(0.9, Math.max(0.35, (t1 - t0 - 0.4) / lines.length));
+  return lines.map((_, i) => t0 + i * stg);
+}
 function drawHook(h, T, t, first) {
+  if (V2) return drawHookV2(h, T, t);
   const k = (first && h.at == null ? 1 : popIn(T, A(h.at ?? 0) - 0.05, 0.4)) * (h.out != null ? 1 - appear(T, A(h.out) - 0.1, 0.35) : 1);
   if (k <= 0) return;
   const lines = String(h.t).split('\n'), size = h.size ?? 92, lh = size * 1.28, y = h.y ?? 420, pad = size * 0.55;
@@ -138,6 +147,24 @@ function drawHook(h, T, t, first) {
   ctx.fillStyle = h.red ? '#F2C9B8' : '#F6E6C2'; ctx.strokeStyle = '#3B1A08'; ctx.lineWidth = 6; ctx.beginPath(); ctx.roundRect(-w / 2, -hgt / 2, w, hgt, 26); ctx.fill(); ctx.stroke();
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = h.red ? '#7A1408' : '#2A0E00';
   lines.forEach((l, i) => ctx.fillText(l, 0, (i - (lines.length - 1) / 2) * lh + size * 0.06));
+  ctx.restore();
+}
+// v2 hook: no card. Each line slams in on its beat, big outlined words over the moving scene; the last line glows gold.
+function drawHookV2(h, T, t) {
+  const kout = h.out != null ? 1 - appear(T, A(h.out) - 0.1, 0.3) : 1; if (kout <= 0) return;
+  const lines = String(h.t).split('\n'), times = hookTimes(h), size = (h.size ?? 92) * 1.08, lh = size * 1.22, y = h.y ?? 420;
+  ctx.save(); ctx.font = `800 ${size}px NotoDeva`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  lines.forEach((l, i) => {
+    const u = clamp((T - times[i]) / 0.28); if (u <= 0) return;
+    const sc = lerp(1.7, 1, eo(u)) * Math.min(1, 1000 / ctx.measureText(l).width), last = i === lines.length - 1;
+    ctx.save(); ctx.translate(540 + Math.sin(t * 1.3 + i) * 4, y + (i - (lines.length - 1) / 2) * lh); ctx.rotate((i % 2 ? 0.018 : -0.018) * (1 - eo(u) * 0.5)); ctx.scale(sc, sc);
+    ctx.globalAlpha = clamp(u * 3) * kout;
+    ctx.shadowColor = 'rgba(10,3,0,0.85)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+    ctx.lineWidth = 22; ctx.strokeStyle = '#1A0802'; ctx.strokeText(l, 0, 0);
+    ctx.shadowColor = last ? 'rgba(255,170,60,0.95)' : 'rgba(0,0,0,0)'; ctx.shadowBlur = last ? 34 : 0; ctx.shadowOffsetY = 0;
+    ctx.fillStyle = last || h.red ? (h.red ? '#FFB49A' : '#FFD98A') : '#FFF3DA'; ctx.fillText(l, 0, 0);
+    ctx.restore();
+  });
   ctx.restore();
 }
 
@@ -232,7 +259,15 @@ export function buildShots(reel, custom = {}) {
   const S = [], CUES = [];
   const cue = (t, type, o = {}) => { if (t == null || !type) return; CUES.push({ t: +Math.max(0, t).toFixed(3), type, ...o }); };
   const addCues = (list) => (list || []).forEach(([a, type, gain = 0.5, extra = {}]) => { if (a == null) return; cue(A(a), type, { gain, ...extra }); });
+  V2 = reel.style !== 'v1';
   const add = (o) => S.push({ zoom: 0, punch: 0, cam: [540, 960], ...o });
+  const num = (v) => (typeof v === 'number' ? v : Array.isArray(v) ? (Array.isArray(v[0]) ? v[0][1] : v[0]) : v && v.from != null ? v.from : null);
+  const camOf = (cast) => {
+    const pts = cast.filter((c) => (LOOKS[c.p] || ['hanuman', 'vanara', 'yogi', 'sita'].includes(c.p)) && num(c.x) != null).map((c) => [num(c.x), num(c.y ?? 1360) - 330 * (num(c.s ?? 0.8) || 0.8)]);
+    if (!pts.length) return [540, 980];
+    const mx = pts.reduce((a, p) => a + p[0], 0) / pts.length, my = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+    return [clamp(mx, 400, 680), clamp(my, 800, 1250)];
+  };
 
   reel.shots.forEach((sh0, idx) => {
     const at = idx === 0 ? 0 : Math.max(0, sh0.at != null ? A(sh0.at) : A(`L${sh0.line}`) - 0.15);
@@ -241,7 +276,11 @@ export function buildShots(reel, custom = {}) {
     if (!tpl) throw new Error(`shot ${idx + 1}: unknown scene "${kind}" (scenes: ${Object.keys(SCENES)}${Object.keys(custom).length ? ', custom: ' + Object.keys(custom) : ''})`);
     const cast = [...(tpl.pre || []), ...(sh.cast || [])], tags = [...(tpl.tags || []), ...(sh.tags || [])], texts = sh.texts || [], fx = sh.fx || [];
     const lamps = sh.lamps ?? tpl.lamps ?? 0.9, heat = sh.heat ?? tpl.heat ?? 0, tint = sh.tint ?? 0;
-    add({ id: sh.id || `S${String(idx + 1).padStart(2, '0')}`, at, note: sh.note || kind, zoom: sh.zoom ?? 0, cam: sh.cam || [540, 960], draw(lt, d, t) {
+    const kicks = V2 ? [...tags.filter((g) => g.at != null && g.in !== null).map((g) => A(g.at)), ...(sh.hook ? hookTimes(sh.hook).slice(1) : [])] : [];
+    add({ id: sh.id || `S${String(idx + 1).padStart(2, '0')}`, at, note: sh.note || kind,
+      zoom: sh.zoom ?? (V2 ? (kind === 'verse' || kind === 'source' ? 0.05 : 0.09) : 0), punch: sh.punch ?? (V2 && idx > 0 ? 0.06 : 0),
+      cam: sh.cam || (V2 ? camOf(cast) : [540, 960]), pan: sh.pan ?? (V2 ? (idx % 2 ? 46 : -46) : 0), kicks, reveal: V2 && idx === 0 ? (sh.reveal ?? 0.28) : 0,
+      atmos: sh.atmos ?? (kind === 'verse' ? 0.6 : 1), draw(lt, d, t) {
       const T = t;
       ctx.save();
       const sk = (sh.shake || []).map(A).reduce((acc, a) => { const d2 = T - a; return d2 > 0 && d2 < 0.45 ? acc + (1 - d2 / 0.45) : acc; }, 0);
@@ -264,6 +303,7 @@ export function buildShots(reel, custom = {}) {
       if (sh.hook) drawHook(sh.hook, T, t, idx === 0);
       ctx.restore();
     } });
+    if (V2) { if (idx === 0) { cue(0.0, 'boom', { gain: 0.55 }); cue(0.02, 'shimmer', { gain: 0.5 }); } else cue(Math.max(0, at - 0.12), 'swipe', { gain: 0.7 }); }
     addCues(tpl.cues); addCues(sh.cues);
     tags.forEach((g) => { if (g.sfx === false || g.at == null || g.in === null) return; cue(A(g.at), g.sfx || 'pop', { gain: g.gain ?? 0.4 }); });
   });

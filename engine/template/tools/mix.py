@@ -235,6 +235,77 @@ if mus and mus not in ('none', 'sections'):
             lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
             m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
         mix += m
+
+# ---------- sound v2 (Dec 2026): dholak groove under the story, drop to tanpura for the verse, groove back for the lesson ----------
+def dholak(dur, bpm=84, seed=3):
+    r = np.random.default_rng(seed); x = np.zeros(int(dur * SR) + SR); m = 60 / bpm / 2
+    def bass(v):
+        d = 0.42; t = tt(d); f = 85 + 60 * np.exp(-t * 28)
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) + lp(noise(d), 600) * np.exp(-t * 60) * 0.35) * v
+    def treb(v, bright=1.0):
+        d = 0.16; t = tt(d); ring = (np.sin(2 * np.pi * 520 * t) + 0.6 * np.sin(2 * np.pi * 790 * t) + 0.3 * np.sin(2 * np.pi * 1240 * t)) * np.exp(-t * 26)
+        return (ring * 0.5 + bp(noise(d), 1800, 6500) * np.exp(-t * 55) * 0.6 * bright) * v
+    def slap(v): d = 0.08; t = tt(d); return bp(noise(d), 900, 5000) * np.exp(-t * 70) * v * 0.7
+    def manjira(v):
+        d = 0.9; t = tt(d); y = sum(np.sin(2 * np.pi * f * t) * g for f, g in [(2210, 0.5), (3390, 0.35), (4870, 0.25), (6230, 0.15)])
+        return y * np.exp(-t * 5.5) * v * 0.35
+    pat = ['dha', 'ge', 'na', 'ti', 'na', 'ka', 'dhi', 'na']
+    k = 0; tpos = 0.0
+    while tpos < dur:
+        b = pat[k % 8]; v = 0.75 + 0.25 * r.random(); j = int((tpos + r.normal(0, 0.006)) * SR)
+        hits = {'dha': [bass(v), treb(v * 0.7)], 'dhi': [bass(v * 0.8), treb(v * 0.8)], 'ge': [bass(v * 0.65)], 'na': [treb(v)], 'ti': [treb(v * 0.5, 0.6)], 'ka': [slap(v)]}[b]
+        if k % 8 in (0, 4): hits.append(manjira(0.8 if k % 8 == 0 else 0.5))
+        for h in hits:
+            if j >= 0 and j + len(h) < len(x): x[j:j + len(h)] += h
+        k += 1; tpos += m
+    return x[:int(dur * SR)]
+
+def tanpura_seg(dur):
+    sa = 138.6; x = np.zeros(int(dur * SR) + 4 * SR); cyc = [sa * 0.75, sa, sa, sa / 2]
+    def pluck(f, d=3.0):
+        t = tt(d); y = sum(np.sin(2 * np.pi * f * h * t * (1 + 0.0004 * h)) * (1 / h ** 0.9) * np.exp(-t * (0.6 + 0.25 * h)) for h in range(1, 16))
+        y = y * (1 + 0.25 * np.sin(2 * np.pi * 0.7 * t)); y[:int(0.01 * SR)] *= np.linspace(0, 1, int(0.01 * SR)); return y
+    Pl = {f: pluck(f) for f in set(cyc)}; k = 0; tpos = 0.0
+    while tpos < dur:
+        y = Pl[cyc[k % 4]]; i = int(tpos * SR); x[i:i + len(y)] += y * (0.8 if k % 4 else 1.0); k += 1; tpos += 0.62 * (2.0 if k % 4 == 0 else 1.0)
+    return lp(x[:int(dur * SR)], 6000)
+
+V2 = False
+RJ = P / 'reel.json'
+if RJ.exists():
+    reel = json.loads(RJ.read_text()); V2 = reel.get('style') != 'v1'
+if V2:
+    LJ = json.loads((P / 'data/lines.json').read_text())
+    L = LJ['lines'] if isinstance(LJ, dict) else LJ
+    def lspan(i): l = L[i]; return (l.get('s', l.get('start')), l.get('e', l.get('end')))
+    vlines = [sh.get('line') for sh in reel['shots'] if sh.get('scene') == 'verse' and sh.get('line') is not None] + [x for sh in reel['shots'] if sh.get('scene') == 'verse' for x in sh.get('lines', [])]
+    vs, ve = (lspan(min(vlines))[0], lspan(max(vlines))[1]) if vlines else (None, None)
+    oi = next((i for i, l in enumerate(L) if 'अंजनेय' in l.get('text', '')), len(L) - 1); os_ = lspan(oi)[0]
+    def put(y, t0, lev, fi=0.25, fo=0.6, duck=0.35):
+        y = y / (np.sqrt(np.mean(y ** 2)) + 1e-12) * db(lev); n = len(y)
+        if fi: y[:int(fi * SR)] *= np.linspace(0, 1, int(fi * SR))
+        if fo: y[-int(fo * SR):] *= np.linspace(1, 0, int(fo * SR))
+        i0 = int(t0 * SR); n = min(n, N - i0); y = y[:n]
+        if voice is not None and duck:
+            lev_ = np.abs(voice.mean(1)); lev_ = signal.lfilter([1 - 0.999], [1, -0.999], lev_); lev_ /= lev_.max() + 1e-9
+            y = y * (1 - duck * np.clip(lev_[i0:i0 + n] * 3, 0, 1))
+        mix[i0:i0 + n, 0] += y * 0.97; mix[i0:i0 + n, 1] += y
+    g_end1 = (vs - 0.35) if vs else os_ + 1.5
+    if g_end1 > 1.0: put(dholak(g_end1, seed=1), 0.0, -29, fi=0.05, fo=0.5)
+    if vs:
+        put(tanpura_seg(ve - vs + 1.6), vs - 0.4, -27, fi=0.6, fo=1.0, duck=0.15)
+        g2 = DUR - (ve + 0.15)
+        if g2 > 1.5: put(dholak(g2, seed=2), ve + 0.15, -27.5, fi=0.4, fo=1.6)
+    # voice polish: low-cut, presence lift, gentle compression, short room
+    if voice is not None:
+        mix -= voice
+        v = voice.mean(1); v = hp(v, 85); v = v + bp(v, 2500, 5500) * 0.45 - bp(v, 200, 320) * 0.2
+        e = signal.lfilter([1 - 0.995], [1, -0.995], np.abs(v)); thr = np.percentile(e[e > 1e-6], 70) if np.any(e > 1e-6) else 1
+        gain = np.where(e > thr, (thr / (e + 1e-12)) ** (1 - 1 / 2.5), 1.0); v = v * gain
+        ir_n = int(0.35 * SR); ir = rng.standard_normal(ir_n) * np.exp(-np.linspace(0, 9, ir_n)); ir = lp(ir, 3500)
+        wet = signal.fftconvolve(v, ir)[:len(v)]; wet *= 0.06 * np.abs(v).max() / (np.abs(wet).max() + 1e-9)
+        v = v + wet; v *= db(-18.5) / (np.sqrt(np.mean(v ** 2)) + 1e-12)
+        mix += np.stack([v, v], 1)
 # effects
 for c in cj['cues']:
     LF = SND / 'fx' / f"{c['type']}.wav"
@@ -246,7 +317,7 @@ for c in cj['cues']:
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
     x = fn(**({'d': c['dur']} if c.get('dur') else {}))
-    x = lp(x, 5000) * db(LEVEL[c['type']]) * (1.0 if c['type'] != 'bell' else 1.0) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
+    x = lp(x, 9000 if V2 else 5000) * db(LEVEL[c['type']]) * (1.0 if c['type'] != 'bell' else 1.0) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
     i = int(c['t'] * SR); n = min(len(x), N - i)
     if n > 0 and i >= 0: pan = c.get('pan', 0.0); mix[i:i + n, 0] += x[:n] * (1 - max(0, pan)); mix[i:i + n, 1] += x[:n] * (1 + min(0, pan))
 # master: gentle soft-clip, peak -1 dBFS

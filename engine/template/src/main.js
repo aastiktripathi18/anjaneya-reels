@@ -5,6 +5,7 @@ import { T, loadTiming } from './core/timing.js';
 import { buildCaptions, drawCaption, captionList } from './core/captions.js';
 import { buildShots } from './shots.js';
 import { loadImages } from './core/brand.js';
+import { atmos, filmGrain } from './atmos.js';
 
 const cv = document.getElementById('cv');
 setCtx(cv.getContext('2d'));
@@ -16,19 +17,25 @@ function draw(t) {
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = end - sh.at, lt = t - sh.at;
-  // camera: punch-in on the cut + a slow push across the shot ("camera always moving")
+  // camera v2: punch-in on the cut, a slow push + drift across the shot, a kick on every beat (tag / hook word),
+  // and on the very first shot a pull-out reveal so frame 1 is already moving
   const punch = 1 + (sh.punch ?? 0.05) * (1 - eo(clamp(lt / 0.4)));
   const drift = 1 + (sh.zoom ?? 0.035) * eio(clamp(lt / d));
+  const kick = 1 + (sh.kicks || []).reduce((a, k) => (t >= k && t < k + 0.6 ? a + 0.035 * Math.exp(-(t - k) / 0.11) : a), 0);
+  const reveal = i === 0 && sh.reveal ? 1 + sh.reveal * (1 - eo(clamp(t / 1.5))) : 1;
   const [cx, cy] = sh.cam || [540, 900];
-  ctx.save(); ctx.translate(cx, cy); ctx.scale(punch * drift, punch * drift); ctx.translate(-cx, -cy);
+  const pan = (sh.pan ?? 0) * (eio(clamp(lt / d)) - 0.5);
+  ctx.save(); ctx.translate(cx + pan, cy); const z = punch * drift * kick * reveal; ctx.scale(z, z); ctx.rotate((sh.roll ?? 0) * Math.sin(t * 0.5)); ctx.translate(-cx, -cy);
   sh.draw(lt, d, t);
   ctx.restore();
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
+  if (sh.atmos !== false && OP.atmos) atmos(t, sh.id === 'OUT' ? 0.35 : sh.atmos ?? 1);
   if (i > 0 && lt < 0.14) { ctx.fillStyle = '#FFE7B0'; ctx.globalAlpha = 0.22 * (1 - lt / 0.14); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-  // fade from / to black on the first and last 0.25 s
-  const fade = Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
+  // fade from / to black on the first and last 0.25 s (v2: no fade-in — frame 1 must already show the scene)
+  const fade = Math.min(OP.atmos ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   drawCaption(t);
+  if (OP.atmos) filmGrain(t, 0.07);
 }
 
 (async () => {
@@ -44,7 +51,7 @@ function draw(t) {
     if (reel && reel.custom) custom = await import('./custom.js');
     const { shots, cues } = buildShots(reel, custom);
     shots.sort((a, b) => a.at - b.at);
-    OP._shots = shots; OP.script = script;
+    OP._shots = shots; OP.script = script; OP.atmos = !!(reel && reel.style !== 'v1');
     OP.duration = () => T.dur;
     OP.draw = draw;
     OP.frame = (t, q = 0.92) => { draw(t); return cv.toDataURL('image/jpeg', q); };

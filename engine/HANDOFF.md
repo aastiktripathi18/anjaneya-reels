@@ -66,3 +66,18 @@ Every new voice goes through `mac/audit_voice.py NAME` with gemini-pro-latest **
 Re-take until both are clean. What helps: no style prefix in the TTS text (it gets read out), anusvara written as म् with
 pauses (त्रिविधम्… नरकस्येदम्… द्वारम्), and simply re-generating 2–4 takes. Old takes are in `reel-voice/old-voices/`.
 Never re-post an old or weak reel — only reels from the current engine whose voice passed this check.
+
+## Style v2 (17 Dec 2026) — why and what
+Data (IG, 3–16 Dec): the reels that did well (bandhu, seedhi, sukh, mati, 5 AM — older hand-built shots.js) had a 35–39 % 3-second
+skip rate and 14–26 s average watch. The reel.json reels (v5+) had 50–66 % skip and 6–7 s watch. Same puppets; the differences:
+reel.json shots had **zoom 0 / punch 0 (a dead-still camera)** and opened on a **static hook card**; the music sat at −32 dB and every
+effect was low-passed at 5 kHz.
+v2 is on by default for every reel.json (set `"style": "v1"` to get the old look):
+- camera: push-in (0.09, verse 0.05) + punch on every cut + lateral drift + a kick on every tag / hook line; shot 0 starts on a
+  pull-out reveal (`reveal`, default 0.28); camera centres on the cast (override with `cam`, `zoom`, `punch`, `pan`)
+- hook: no card — lines slam in one after another over the moving scene, last line in gold (`drawHookV2`)
+- atmosphere (src/atmos.js): drifting smoke, dust motes in the lamp light, lamp gusts, film grain; puppets sway/breathe on their
+  rods (`sway: false` to stop one); per shot `atmos: 0..1`
+- sound (tools/mix.py, V2): boom+shimmer at 0:00, swipe on every cut, dholak keherwa groove (84 BPM, manjira on 1 and 5) under the
+  story → drops to tanpura for the verse → groove back for the lesson; voice gets low-cut, presence lift, 2.5:1 compression and
+  a short room; effects up to 9 kHz. Music sits ~10 dB under the voice in the gaps (was ~18).
