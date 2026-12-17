@@ -280,7 +280,7 @@ export function buildShots(reel, custom = {}) {
     add({ id: sh.id || `S${String(idx + 1).padStart(2, '0')}`, at, note: sh.note || kind,
       zoom: sh.zoom ?? (V2 ? (kind === 'verse' || kind === 'source' ? 0.05 : 0.09) : 0), punch: sh.punch ?? (V2 && idx > 0 ? 0.06 : 0),
       cam: sh.cam || (V2 ? camOf(cast) : [540, 960]), pan: sh.pan ?? (V2 ? (idx % 2 ? 46 : -46) : 0), kicks, reveal: V2 && idx === 0 ? (sh.reveal ?? 0.28) : 0,
-      atmos: sh.atmos ?? (kind === 'verse' ? 0.6 : 1), draw(lt, d, t) {
+      atmos: sh.atmos ?? (kind === 'verse' ? 0.6 : 1), overlay: sh.hook && V2 ? (t) => drawHookV2(sh.hook, t, t) : null, draw(lt, d, t) {
       const T = t;
       ctx.save();
       const sk = (sh.shake || []).map(A).reduce((acc, a) => { const d2 = T - a; return d2 > 0 && d2 < 0.45 ? acc + (1 - d2 / 0.45) : acc; }, 0);
@@ -300,7 +300,7 @@ export function buildShots(reel, custom = {}) {
       tpl.post && tpl.post(T, t);
       texts.forEach((x) => drawText(x, T));
       tags.forEach((g, i) => drawTag(g, T, t, i));
-      if (sh.hook) drawHook(sh.hook, T, t, idx === 0);
+      if (sh.hook && !V2) drawHook(sh.hook, T, t, idx === 0);
       ctx.restore();
     } });
     if (V2) { if (idx === 0) { cue(0.0, 'boom', { gain: 0.55 }); cue(0.02, 'shimmer', { gain: 0.5 }); } else cue(Math.max(0, at - 0.12), 'swipe', { gain: 0.7 }); }

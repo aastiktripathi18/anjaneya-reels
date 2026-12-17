@@ -29,6 +29,7 @@ function draw(t) {
   sh.draw(lt, d, t);
   ctx.restore();
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
+  if (sh.overlay) { ctx.save(); sh.overlay(t); ctx.restore(); }
   if (sh.atmos !== false && OP.atmos) atmos(t, sh.id === 'OUT' ? 0.35 : sh.atmos ?? 1);
   if (i > 0 && lt < 0.14) { ctx.fillStyle = '#FFE7B0'; ctx.globalAlpha = 0.22 * (1 - lt / 0.14); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   // fade from / to black on the first and last 0.25 s (v2: no fade-in — frame 1 must already show the scene)
