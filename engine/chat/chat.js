@@ -170,7 +170,7 @@ function lockScreen(t) {
   const n = C.hook, t1 = LOCK(), out = eo((t - t1) / 0.45); if (out >= 1) return;
   ctx.save(); ctx.translate(0, -H * out * 0.9); ctx.globalAlpha = 1 - out * 0.6;
   const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0E1A4A'); g.addColorStop(0.55, '#1A1036'); g.addColorStop(1, '#05060E');
-  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.globalAlpha *= 0.35; feather(540, 1500, 6.5); ctx.globalAlpha = 1 - out * 0.6;
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.globalAlpha *= 0.35; if (C.avatar === 'gada') gada(540, 1500, 6); else feather(540, 1500, 6.5); ctx.globalAlpha = 1 - out * 0.6;
   ctx.fillStyle = '#EDEFFA'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.font = F(700, 200); ctx.fillText('2:13', 540, 330); ctx.font = F(500, 42); ctx.fillStyle = 'rgba(237,239,250,0.75)'; ctx.fillText('रात', 540, 200);
   // the notification drops in, the hook lines appear one by one
