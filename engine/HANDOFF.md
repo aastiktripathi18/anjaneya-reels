@@ -78,6 +78,6 @@ v2 is on by default for every reel.json (set `"style": "v1"` to get the old look
 - hook: no card — lines slam in one after another over the moving scene, last line in gold (`drawHookV2`)
 - atmosphere (src/atmos.js): drifting smoke, dust motes in the lamp light, lamp gusts, film grain; puppets sway/breathe on their
   rods (`sway: false` to stop one); per shot `atmos: 0..1`
-- sound (tools/mix.py, V2): boom+shimmer at 0:00, swipe on every cut, dholak keherwa groove (84 BPM, manjira on 1 and 5) under the
-  story → drops to tanpura for the verse → groove back for the lesson; voice gets low-cut, presence lift, 2.5:1 compression and
+- sound (tools/mix.py, V2): boom+shimmer at 0:00, swipe on every cut, the reel's bed lifted to −29 dB (was −32), tanpura under the
+  verse. **No dholak** — the owner asked for it to be removed (18 Dec 2026); `dholak()` is still in mix.py but not used; voice gets low-cut, presence lift, 2.5:1 compression and
   a short room; effects up to 9 kHz. Music sits ~10 dB under the voice in the gaps (was ~18).
