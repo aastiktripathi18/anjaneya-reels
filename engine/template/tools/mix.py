@@ -198,11 +198,13 @@ if vf.exists():
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
 # music
+_rj = P / 'reel.json'
+_V2BED = _rj.exists() and json.loads(_rj.read_text()).get('style') != 'v1'
 mus = script.get('music', 'bed')
 if isinstance(mus, list):                              # sections: [{"bed": "damru", "start": 0, "end": 43}, ...]; gaps are silence
     for sec in mus:
         a = load_audio(SND / 'beds' / f"{sec['bed']}.wav")
-        a *= db(sec.get('level', -32 if voice is not None else -24)) / (np.sqrt(np.mean(a ** 2)) + 1e-12)
+        a *= db(sec.get('level', (-29 if _V2BED else -32) if voice is not None else -24)) / (np.sqrt(np.mean(a ** 2)) + 1e-12)
         i0, i1 = int(sec['start'] * SR), min(N, int(sec.get('end', DUR) * SR)); n = i1 - i0
         if n <= 0: continue
         seg_ = np.concatenate([a] * (int(np.ceil(n / len(a))) + 1))[:n].copy()
@@ -291,11 +293,10 @@ if V2:
             y = y * (1 - duck * np.clip(lev_[i0:i0 + n] * 3, 0, 1))
         mix[i0:i0 + n, 0] += y * 0.97; mix[i0:i0 + n, 1] += y
     g_end1 = (vs - 0.35) if vs else os_ + 1.5
-    if g_end1 > 1.0: put(dholak(g_end1, seed=1), 0.0, -29, fi=0.05, fo=0.5)
+    # dholak groove removed 18 Dec 2026 (owner asked for no dholak); bed is lifted instead (see _V2BED)
     if vs:
         put(tanpura_seg(ve - vs + 1.6), vs - 0.4, -27, fi=0.6, fo=1.0, duck=0.15)
         g2 = DUR - (ve + 0.15)
-        if g2 > 1.5: put(dholak(g2, seed=2), ve + 0.15, -27.5, fi=0.4, fo=1.6)
     # voice polish: low-cut, presence lift, gentle compression, short room
     if voice is not None:
         mix -= voice
