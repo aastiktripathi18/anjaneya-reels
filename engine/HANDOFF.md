@@ -82,8 +82,9 @@ v2 is on by default for every reel.json (set `"style": "v1"` to get the old look
   verse. **No dholak** — the owner asked for it to be removed (18 Dec 2026); `dholak()` is still in mix.py but not used; voice gets low-cut, presence lift, 2.5:1 compression and
   a short room; effects up to 9 kHz. Music sits ~10 dB under the voice in the gaps (was ~18).
 
-## Chat format "कृष्ण से चैट" (18 Dec 2026) — current house style
-Owner loved it; all reels from 18 Dec are in this format (parinam … bahas, files reels/<name>-chat.mp4, covers/<name>-chat-cover.jpg).
+## Chat format "कृष्ण से चैट" (18 Dec 2026) — RETIRED 19 Dec
+FLOPPED: parinam-chat on IG after 16 h = 71 views, 72.6% 3-s skip (worst ever). Owner: avoid this style. Back to shadow-puppet v2 + strong hooks from 19 Dec. Kept for reference only.
+Owner first liked it; reels from 18 Dec were briefly in this format (parinam … bahas, files reels/<name>-chat.mp4, covers/<name>-chat-cover.jpg).
 - Engine: engine/chat/ (chat.js canvas renderer, index.html, fonts/, specs/all.json). `engine/chat/chatify.sh <name>` builds ~/faceless-shorts/<name>-chat from an already-aligned <name>-reel (needs data/narration.wav, words.json, lines.json) and writes out/<name>-chat.mp4 (−14 LUFS) + cover.
 - Structure: 2 AM lock screen + notification = hook (from reel.json hook.t), the viewer's first line types as a quick-reply; lines 0–1 = "me" bubbles typed live; then contact bubbles with karaoke word reveal; verse = gold shloka card (Tiro font, ghanta); line 5 = forward ask; line 6 = app link-card with an app screenshot; follow pill at the end.
 - specs/all.json per reel: base `_gita` (कृष्ण, peacock-feather avatar, scr-player.png) or `_hanuman` (हनुमान जी, gada avatar, scr-japalive.png); msgs = [line, side(me|k|shloka|app), emph-map or shloka ref].
