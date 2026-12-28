@@ -108,7 +108,7 @@ Ram ji ke rajyabhishek par Sita Mata ne Hanuman ji ko apna haar diya tha (Ramaya
 Karna ke paas bas 5 minute the. Aur Krishna ka ek sawaal. ⏳
 "Tab tumhara dharm kahan tha, Karna?"
 
-Karna ne kya jawaab diya? Poori kahani YouTube par: @anjaneyaapp
+Karna ne kya jawaab diya? Poori kahani YouTube par: anjaneyaapp
 
 👇 Karna sahi tha ya galat? Ek shabd mein likhiye.
 📲 Us dost ko bhejiye jise Karna sabse zyada pasand hai.
@@ -116,7 +116,7 @@ Karna ne kya jawaab diya? Poori kahani YouTube par: @anjaneyaapp
 #anjaneya #karna #mahabharat #krishna #arjun #suryaputrakarna #hinglish #kahani #sanatan
 ---
 क्व ते धर्मस्तदा गतः
-Matlab: Tab tumhara dharm kahan gaya tha? (Mahabharat, Karna Parva) Poori kahani YouTube par @anjaneyaapp
+Matlab: Tab tumhara dharm kahan gaya tha? (Mahabharat, Karna Parva) Poori kahani YouTube par: anjaneyaapp
 
 ## karna-long | 2027-01-03 20:00 | YouTube long | Karna Ke Aakhri 5 Minute | Krishna Ka Wo Sawaal Jiska Jawaab Nahi Tha
 (chapters are in the YouTube description below)
