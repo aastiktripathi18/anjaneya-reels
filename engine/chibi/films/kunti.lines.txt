@@ -1,0 +1,10 @@
+00|Achird|N|.6|कृष्ण ने कहा, बुआ, जो चाहो माँग लो। और कुंती ने माँगा… दुख।|Krishna ne kaha Bua jo chaho maang lo aur Kunti ne maanga dukh
+01|Achird|N|.4|युद्ध ख़त्म हो चुका था। राज मिल गया था। और कृष्ण… द्वारका लौट रहे थे।|Yuddh khatam ho chuka tha raaj mil gaya tha aur Krishna Dwarka laut rahe the
+02|Charon|K|.6|बुआ… अब तो सब ठीक है। कुछ तो माँगिए।|Bua ab toh sab theek hai kuchh toh maangiye
+03|Vindemiatrix|U|.6|तो मुझे… मेरे पुराने दुख, लौटा दो।|Toh mujhe mere purane dukh lauta do
+04|Charon|K|.6|दुख?|Dukh?
+05|Vindemiatrix|U|.6|जब हम, आग से बचकर भागे… तुम थे। जब वन में, भूखे थे… तुम थे। हर मुसीबत में… तुम थे।|Jab hum aag se bachkar bhaage tum the jab van mein bhookhe the tum the har museebat mein tum the
+06|Vindemiatrix|U|1.0|अब सुख आया है… और तुम, जा रहे हो।|Ab sukh aaya hai aur tum ja rahe ho
+07|Vindemiatrix|U|1.2|विपदः सन्तु ताः शश्वत्, तत्र तत्र जगद्गुरो। वो मुसीबतें, बार बार आएँ… क्योंकि हर बार, तुम आते हो।|_ _ _ _ _ _ _ Wo museebatein baar baar aayein kyunki har baar tum aate ho
+08|Achird|N|1.0|सोचिए… आपकी सबसे मुश्किल रात में, कौन आया था?|Sochiye aapki sabse mushkil raat mein kaun aaya tha?
+09|Achird|N|3.2|उसका नाम, कमेंट में लिखिए। और हो सके तो… आज उसे, बता भी दीजिए।|Uska naam comment mein likhiye aur ho sake toh aaj use bata bhi dijiye

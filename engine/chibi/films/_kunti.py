@@ -1,0 +1,32 @@
+# she asked for sorrow
+def lakh(c, t): night(c, t); rrect(c, 160, 760, 760, 700, 10); fs(c, '#5A2A1E', 8); [(rrect(c, 230 + i * 220, 900, 130, 180, 50), fs(c, '#FFB04A', 6)) for i in range(3)]; c.move_to(100, 780); c.line_to(540, 540); c.line_to(980, 780); c.close_path(); fs(c, '#6E3424', 8); flames(c, t, 120, 960, 830, 330, 7); flames(c, t + 2, 60, 1020, 1500, 300, 9); c.save(); c.identity_matrix(); glow(c, 540, 900, 900, '#FF7A2A', .4); c.restore()
+BG['lakh'] = lakh
+def vidai(c, t, k, t0): x = lerp(520, 640, k); put(c, x + 20, krishna, t, ex(mouth='smile', brow=-.4, look=(-.6, 0)), dict(shadow=0), s=.74, y=1525); rath(c, x, 1640, 1.2, t, spin=t * 1.2)
+def ghost(c, t, k, t0): glow(c, 790, 1130, 420, '#FFE08A', .55 * sm(k * 2))
+S(0, 'palace', 1185, 1.25, [A('krishna', 330, 'soft', look=(.6, 0), pose=dict(armR=-1.0)), A('kunti', 760, 'soft', look=(-.6, 0))], pill=[('Dukh kyun maanga?', 74, 330)], still=1)
+S(w(0, 9) - .1, 'palace', 1155, 1.85, [A('kunti', 540, 'joycry', look=(-.3, 0))], pill=[('Dukh kyun maanga?', 74, 330)], still=1)
+S(ST[1] - .2, 'palace', 1185, 1.0, [A('yudhi', 540, 'happy', s=1.05, y=1520), A('bhima', 250, 'happy', s=.95), A('arjunw', 840, 'happy', s=.95)], pre=lambda c, t, k, t0: throne(c, 540, 1500), fade=.4, pill=[('Yuddh khatam', 62, -330)])
+S(w(1, 10), 'dusk', 1250, 1.1, [], post=vidai, fade=.4)
+SH[-1] = (SH[-1][0], 'kurud') + SH[-1][2:]
+S(ST[2] - .2, 'palace', 1155, 1.8, [A('krishna', 540, 'soft', talk_='K', look=(.4, 0))])
+S(ST[3] - .2, 'palace', 1155, 1.85, [A('kunti', 540, 'soft', talk_='U', look=(-.3, 0), brow=-.7)])
+S(ST[4] - .15, 'palace', 1155, 1.9, [A('krishna', 540, 'shock', talk_='K')])
+S(ST[5] - .2, 'lakh', 1230, 1.1, [A('kunti', (420, 560), 'shock', walk=1, s=.95, look=(.6, 0)), A('yudhiv', (230, 340), 'shock', walk=1, s=.85, look=(.6, 0))], fade=.4)
+S(w(5, 6) - .1, 'lakh', 1230, 1.25, [A('kunti', 330, 'joycry', s=1.0, look=(.6, -.2)), A('krishna', 760, 'soft', s=1.05, look=(-.6, 0), pose=dict(armL=1.2, glow=1))], pre=ghost)
+S(w(5, 8), 'forest', 1230, 1.1, [A('kunti', 540, 'sad', s=1.0, look=(0, .7)), A('yudhiv', 240, 'sad', s=.9, look=(.5, .6)), A('drau', 850, 'sad', s=.9, look=(-.5, .6))], post=lambda c, t, k, t0: bowl(c, 540, 1640, 1.3, 0, t, 0), fade=.3)
+S(w(5, 13) - .1, 'forest', 1200, 1.3, [A('krishna', 740, 'happy', s=1.1, look=(-.6, 0), pose=dict(armL=1.1)), A('kunti', 330, 'joycry', s=1.0, look=(.6, 0))], pre=ghost, post=lambda c, t, k, t0: bowl(c, 545, 1310, 1.0, 1, t))
+S(w(5, 15), 'kuru', 1230, 1.1, [], post=lambda c, t, k, t0: (lambda X: (put(c, X + 100, arjunw, t, ex(brow=.6, mouth='flat'), dict(shadow=0), s=.7, y=1530), put(c, X - 90, krishna, t, ex(mouth='smile'), {}, s=.72, y=1530), rath(c, X, 1640, 1.25, t, spin=t * 4)))(lerp(420, 640, k)), fade=.3)
+S(w(5, 18), 'palace', 1155, 1.9, [A('kunti', 540, 'joycry', talk_='U', look=(-.3, -.2))])
+S(ST[6] - .3, 'palace', 1155, 1.85, [A('kunti', 540, 'soft', talk_='U')], fade=.3)
+S(w(6, 4), 'palace', 1155, 2.0, [A('kunti', 540, 'cry', talk_='U', look=(-.3, 0))])
+S(ST[7] - .4, 'void', 1130, 1.0, [A('kunti', 540, 'shut', talk_='U', s=1.3, y=1720, tears=.7, pose=dict(clasp=1, armL=-.4, armR=.4))], fade=.5, ov=lambda o, t, k, t0: place(o, verse(t, 7, [['विपदः', 'सन्तु', 'ताः', 'शश्वत्'], ['तत्र', 'तत्र', 'जगद्गुरो']], 'Shrimad Bhagavatam 1.8.25', '', 999), 190))
+S(w(7, 7), 'palace', 1155, 1.9, [A('kunti', 540, 'joycry', talk_='U', look=(-.3, -.1))], fade=.4)
+S(w(7, 12), 'palace', 1185, 1.4, [A('krishna', 340, 'joycry', look=(.6, 0), pose=dict(armR=-1.15)), A('kunti', 740, 'joycry', talk_='U', look=(-.6, 0), pose=dict(armL=1.15))], fade=.3)
+S(ST[8] - .5, 'home', 1165, 1.3, [A('son', 540, 'sad', look=(0, .6), y=1600)], fade=.6)
+S(w(8, 6), 'ndoor', 1215, 1.25, [A('dost', (470, 540), 'soft', s=1.1, y=1590)], post=lambda c, t, k, t0: glow(c, 540, 1240, 480, '#FFE08A', .4), fade=.4, pill=[('Kaun aaya tha?', 74, 330)])
+def EN_(t, **o): S(t, 'door', 1200, 1.25, [A('son', 330, 'joycry', look=(.6, 0)), A('dost', 750, 'happy', look=(-.6, 0))], **o)
+EN_(ST[9] - .4, fade=.4); EN_(w(9, 2), pill=[('Uska naam likhiye ❤', 72, 340)]); EN_(w(9, 9), pill=[('Aaj use bata dijiye', 68, 340)]); EN_(EN[9] + .15, ov=lambda o, t, k, t0: cards(o, t, t0))
+def cues():
+    dump('Kunti ne dukh maanga', [q(.3, 'chimes', .4), q(w(0, 10), 'thud', .4), q(w(1, 10), 'wind', .3), q(ST[4], 'heartbeat', .4), q(ST[5], 'swell', .4), q(w(5, 6), 'shimmer', .5), q(w(5, 13), 'shimmer', .5), q(w(5, 15), 'thud', .4), q(w(6, 4), 'heartbeat', .4), q(ST[7] - .3, 'ghanta', .55), q(w(7, 12), 'shimmer', .4), q(w(8, 6), 'bell', .35), q(w(9, 2), 'pop', .4), q(EN[9] + .2, 'chimes', .4)],
+        [bed_('kunti', 0, None, -30, .2, 1.5), bed_('om', ST[7] - .4, w(7, 7), -32), bed_('bansuri', w(5, 5), ST[6], -33, .8, 1.2), bed_('bansuri', ST[7] - .3, ST[8] - .4, -31, .8, 1.2)], ['Shrimad Bhagavatam 1.8.25'])
+MUS = (64, 0, [(0, .5, .2, 0), (1, .55, .3, .2), (3, .4, .35, 0), (5, .55, .5, .3), (6, .35, .45, 0), (7, .4, .55, 0), (8, .5, .4, .2), (9, .65, .6, .5)])

@@ -26,9 +26,9 @@
    "note": "hook: salary up, new phone — still something missing",
    "lamps": 0.9,
    "hook": {
-    "t": "सैलरी बढ़ी… फ़ोन नया…\nफिर भी कुछ कम?",
+    "t": "आपकी सैलरी कभी काफ़ी नहीं होगी।\nगीता ने वजह बता दी थी।",
     "y": 380,
-    "size": 88,
+    "size": 84,
     "out": "L1-0.1"
    },
    "cast": [

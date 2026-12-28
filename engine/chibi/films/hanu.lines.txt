@@ -1,0 +1,9 @@
+00|Achird|N|.5|हनुमान जी को, दुनिया का सबसे महँगा हार मिला… और उन्होंने, दाँतों से तोड़ दिया।|Hanuman ji ko duniya ka sabse mehenga haar mila aur unhone daanton se tod diya
+01|Achird|N|.4|राम के राज्याभिषेक का दिन था। सीता माता ने, अपना मोतियों का हार… हनुमान को दे दिया।|Ram ke rajyabhishek ka din tha Sita Mata ne apna motiyon ka haar Hanuman ko de diya
+02|Achird|N|.4|हनुमान, एक एक मोती तोड़ते… अंदर झाँकते… और फेंक देते।|Hanuman ek ek moti todte andar jhaankte aur phenk dete
+03|Fenrir|L|.5|ये क्या कर रहे हो? इतना क़ीमती हार!|Ye kya kar rahe ho? itna keemti haar!
+04|Orus|H|.6|देख रहा हूँ… इसमें राम हैं, या नहीं। जिसमें राम नहीं… वो मेरे, किस काम का?|Dekh raha hoon ismein Ram hain ya nahi jismein Ram nahi wo mere kis kaam ka?
+05|Fenrir|L|.7|तो क्या… तुम्हारे अंदर राम हैं?|Toh kya tumhare andar Ram hain?
+06|Achird|N|1.2|और हनुमान ने, अपना सीना खोलकर… दिखा दिया।|Aur Hanuman ne apna seena kholkar dikha diya
+07|Achird|N|.9|पूरी सभा, चुप हो गई। लोग, हार की क़ीमत देख रहे थे। और हनुमान… उसके अंदर।|Poori sabha chup ho gayi log haar ki keemat dekh rahe the aur Hanuman uske andar
+08|Achird|N|3.0|आपके दिल में कौन है? कमेंट में लिखिए… जय श्री राम।|Aapke dil mein kaun hai? comment mein likhiye Jai Shri Ram

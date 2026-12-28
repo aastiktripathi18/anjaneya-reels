@@ -1,0 +1,10 @@
+00|Achird|N|.5|एक ग़लत शब्द… और कुंभकर्ण, छह महीने के लिए सो गया।|Ek galat shabd aur Kumbhkaran chhah mahine ke liye so gaya
+01|Achird|N|.4|कुंभकर्ण ने, सालों तपस्या की। वो माँगने वाला था… इंद्रासन। यानी, इंद्र की गद्दी।|Kumbhkaran ne saalon tapasya ki wo maangne waala tha Indrasan yaani Indra ki gaddi
+02|Achird|N|.5|देवता घबरा गए। कहते हैं, माँगते समय… माँ सरस्वती, उसकी जीभ पर बैठ गईं।|Devta ghabra gaye kehte hain maangte samay Maa Saraswati uski jeebh par baith gayi
+03|Orus|B|.3|माँगो, पुत्र!|Maango putra!
+04|Fenrir|Q|.4|मुझे… निद्रासन चाहिए!|Mujhe Nidrasan chahiye!
+05|Orus|B|.6|तथास्तु!|Tathastu!
+06|Achird|N|.6|इंद्रासन की जगह… निद्रासन। यानी, नींद।|Indrasan ki jagah Nidrasan yaani neend
+07|Achird|N|.8|तब से वो, छह महीने सोता… और बस एक दिन, जागता।|Tab se wo chhah mahine sota aur bas ek din jaagta
+08|Achird|N|.8|आज, नए साल का पहला दिन है। आप भी, कुछ माँगेंगे। बस… शब्द, सोच समझकर चुनिए।|Aaj naye saal ka pehla din hai aap bhi kuchh maangenge bas shabd soch samajhkar chuniye
+09|Achird|N|3.0|इस साल के लिए, आपका एक शब्द क्या है? कमेंट में लिखिए।|Is saal ke liye aapka ek shabd kya hai? comment mein likhiye

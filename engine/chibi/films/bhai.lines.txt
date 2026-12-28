@@ -1,0 +1,20 @@
+00|Achird|N|.7|मैं अपने बड़े भाई से, घर का केस जीत गया। और उसी रात पता चला… वो जानबूझकर हारे थे।|Main apne bade bhai se ghar ka case jeet gaya aur usi raat pata chala wo jaanbujhkar haare the
+01|Achird|N|.6|पापा के जाने के बाद, एक घर था… और हम दो भाई। बात बढ़ी। बोलचाल बंद हुई। और मैंने, केस कर दिया।|Papa ke jaane ke baad ek ghar tha aur hum do bhai baat badhi bolchaal band hui aur maine case kar diya
+02|Achird|N|.4|फ़ैसले के दिन, भैया ने बस इतना कहा।|Faisle ke din Bhaiya ne bas itna kaha
+03|Orus|H|.8|घर इसी को दे दीजिए, जज साहब।|Ghar isi ko de dijiye judge sahab
+04|Achird|N|.9|मैं जीत गया। घर मेरा था। पूरा का पूरा… ख़ाली।|Main jeet gaya ghar mera tha poora ka poora khaali
+05|Achird|N|.7|उस रात, स्टोर में हमारा पुराना कैरम बोर्ड मिला। उसके पीछे, बचपन के स्कोर लिखे थे। छोटू… सत्तावन। भैया… शून्य।|Us raat store mein hamara purana carrom board mila uske peechhe bachpan ke score likhe the Chhotu sattavan Bhaiya shoonya
+06|Achird|N|1.0|जबकि पूरे मोहल्ले में… भैया को, कोई नहीं हरा पाता था।|Jabki poore mohalle mein Bhaiya ko koi nahi hara paata tha
+07|Achird|N|.8|और मुझे, भरत याद आ गए।|Aur mujhe Bharat yaad aa gaye
+08|Achird|N|.5|भरत को, अयोध्या का पूरा राज मिल गया था। बिना लड़े। बिना माँगे।|Bharat ko Ayodhya ka poora raaj mil gaya tha bina lade bina maange
+09|Achird|N|.6|पर वो सिंहासन पर बैठे नहीं। जंगल गए… और राम के पैरों में, गिर पड़े।|Par wo singhasan par baithe nahi jungle gaye aur Ram ke pairon mein gir pade
+10|Puck|B|.6|भैया… घर चलिए। ये सब, आपका है।|Bhaiya ghar chaliye ye sab aapka hai
+11|Iapetus|R|.8|पिताजी का वचन है, भरत। राज… तुम सँभालो।|Pitaji ka vachan hai Bharat raaj tum sambhalo
+12|Achird|N|.7|प्रभु करि कृपा पाँवरीं दीन्हीं। सादर भरत सीस धरि लीन्हीं।|_ _ _ _ _ _ _ _ _ _
+13|Achird|N|.9|भरत, राम की खड़ाऊँ सिर पर रखकर लौटे। चौदह साल… सिंहासन पर खड़ाऊँ रहीं। और भरत… ज़मीन पर सोए।|Bharat Ram ki khadaun sir par rakhkar laute chaudah saal singhasan par khadaun rahi aur Bharat zameen par soye
+14|Achird|N|1.1|एक भाई ने, राज छोड़ा। दूसरे ने, राज लेने से मना कर दिया। और मैंने… एक घर के लिए, भाई छोड़ दिया।|Ek bhai ne raaj chhoda doosre ne raaj lene se mana kar diya aur maine ek ghar ke liye bhai chhod diya
+15|Achird|N|.6|रात के दो बजे, मैं कैरम बोर्ड लेकर, उनके दरवाज़े पर खड़ा था।|Raat ke do baje main carrom board lekar unke darwaaze par khada tha
+16|Achird|S|1.0|भैया… एक गेम खेलोगे?|Bhaiya ek game kheloge?
+17|Orus|H|1.3|आ जा छोटू… पर इस बार, मैं नहीं हारूँगा।|Aa ja Chhotu par is baar main nahi haarunga
+18|Achird|N|1.3|उस रात, मैं पहली बार हारा। और पहली बार… सच में जीता।|Us raat main pehli baar haara aur pehli baar sach mein jeeta
+19|Achird|N|3.2|अगर किसी भाई या बहन से, बात बंद है… तो आज, पहला फ़ोन, आप कर लीजिए। और कमेंट में, उनका नाम लिखिए।|Agar kisi bhai ya behen se baat band hai toh aaj pehla phone aap kar lijiye aur comment mein unka naam likhiye

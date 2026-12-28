@@ -1,0 +1,17 @@
+00|Achird|N|.7|उस रात मैंने, तीन अमीर दोस्तों को फ़ोन किया। और आया वो… जिसे मैंने, फ़ोन ही नहीं किया था।|Us raat maine teen ameer doston ko phone kiya aur aaya wo jise maine phone hi nahi kiya tha
+01|Achird|N|.6|रात के दो बजे। अस्पताल। पत्नी का ऑपरेशन था… और पैसे, कम पड़ गए थे।|Raat ke do baje aspataal patni ka operation tha aur paise kam pad gaye the
+02|Achird|N|.8|पहले दोस्त ने कहा… यार, अभी तो मुश्किल है। दूसरे ने कहा… सुबह बात करते हैं। तीसरे ने… फ़ोन काट दिया।|Pehle dost ne kaha yaar abhi toh mushkil hai doosre ne kaha subah baat karte hain teesre ne phone kaat diya
+03|Achird|N|.6|तभी गेट पर, एक पुरानी साइकिल रुकी। रमेश। स्कूल वाला। जिससे, सालों से बात नहीं हुई थी।|Tabhi gate par ek purani cycle ruki Ramesh school waala jisse saalon se baat nahi hui thi
+04|Rasalgethi|F|.7|भाई… ज़्यादा तो नहीं है। पर जो है… ले आया।|Bhai zyada toh nahi hai par jo hai le aaya
+05|Achird|N|1.0|उसके हाथ में, कुछ मुड़े हुए नोट थे। कुल… दो हज़ार।|Uske haath mein kuchh mude hue note the kul do hazaar
+06|Achird|N|.7|और मुझे, कुरुक्षेत्र याद आ गया।|Aur mujhe Kurukshetra yaad aa gaya
+07|Achird|N|.4|युद्ध से पहले, दुर्योधन और अर्जुन… दोनों, कृष्ण के पास मदद माँगने पहुँचे।|Yuddh se pehle Duryodhan aur Arjun dono Krishna ke paas madad maangne pahunche
+08|Charon|K|.6|एक तरफ़, मेरी पूरी सेना। दूसरी तरफ़, मैं अकेला… बिना हथियार।|Ek taraf meri poori sena doosri taraf main akela bina hathiyaar
+09|Puck|J|.7|मुझे… आप चाहिए, केशव।|Mujhe aap chahiye Keshav
+10|Achird|N|.6|दुर्योधन हँसा। उसे, लाखों सैनिक मिले। अर्जुन को… बस, एक दोस्त।|Duryodhan hansa use laakhon sainik mile Arjun ko bas ek dost
+11|Achird|N|1.1|और युद्ध कौन जीता… ये पूरी दुनिया जानती है।|Aur yuddh kaun jeeta ye poori duniya jaanti hai
+12|Achird|N|.7|रमेश पूरी रात, मेरे साथ, उस बेंच पर बैठा रहा। कुछ बोला नहीं। बस… बैठा रहा। सुबह डॉक्टर बाहर आए… सब ठीक था।|Ramesh poori raat mere saath us bench par baitha raha kuchh bola nahi bas baitha raha subah doctor bahar aaye sab theek tha
+13|Achird|S|.7|यार… तुझे पता कैसे चला?|Yaar tujhe pata kaise chala?
+14|Rasalgethi|F|1.2|बस… पता चल गया। तू ये बता, चाय पिएगा?|Bas pata chal gaya tu ye bata chai piyega?
+15|Achird|N|1.0|सेना कितनी बड़ी है… इससे कुछ नहीं होता। साथ कौन खड़ा है… सब उसी से होता है।|Sena kitni badi hai isse kuchh nahi hota saath kaun khada hai sab usi se hota hai
+16|Achird|N|3.2|आपका रमेश कौन है? ये उसे भेज दीजिए। और कमेंट में, उसका नाम लिखिए।|Aapka Ramesh kaun hai? ye use bhej dijiye aur comment mein uska naam likhiye

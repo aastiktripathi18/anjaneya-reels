@@ -1,0 +1,17 @@
+00|Sulafat|N|.7|माँ की सबसे सुंदर साड़ी, फटी हुई थी। और फाड़ी… उन्होंने ख़ुद थी।|Maa ki sabse sundar saree phati hui thi aur phaadi unhone khud thi
+01|Sulafat|N|.5|मैं सात साल की थी। स्कूल में नाटक था… और मुझे, राजकुमारी बनना था। मैंने कहा, माँ… सबके पास नई ड्रेस है।|Main saat saal ki thi school mein naatak tha aur mujhe rajkumari banna tha maine kaha Maa sabke paas nayi dress hai
+02|Gacrux|M|.8|तेरी भी आ जाएगी।|Teri bhi aa jayegi
+03|Sulafat|N|.6|अगली सुबह, मेरे बिस्तर पर, लाल रंग का एक लहँगा रखा था। सोने के किनारे वाला। मैंने पूछा… कहाँ से आया?|Agli subah mere bistar par laal rang ka ek lehenga rakha tha sone ke kinaare waala maine poocha kahan se aaya?
+04|Gacrux|M|.9|कुछ नहीं… पुराना कपड़ा पड़ा था।|Kuchh nahi purana kapda pada tha
+05|Sulafat|N|.7|बीस साल बाद, अलमारी साफ़ करते हुए, माँ की शादी की तस्वीर मिली। वही लाल रंग। वही… सोने का किनारा।|Bees saal baad almaari saaf karte hue Maa ki shaadi ki tasveer mili wahi laal rang wahi sone ka kinaara
+06|Sulafat|N|1.0|और उसके नीचे, उनकी शादी की साड़ी। आधी… कटी हुई।|Aur uske neeche unki shaadi ki saree aadhi kati hui
+07|Sulafat|N|.8|तब मुझे, द्रौपदी याद आ गईं।|Tab mujhe Draupadi yaad aa gayi
+08|Sulafat|N|.6|कहते हैं, एक दिन कृष्ण की उँगली कट गई। सब कपड़ा ढूँढने दौड़े। और द्रौपदी ने… अपनी साड़ी फाड़कर, बाँध दी।|Kehte hain ek din Krishna ki ungli kat gayi sab kapda dhoondhne daude aur Draupadi ne apni saree phaadkar baandh di
+09|Sulafat|N|.7|बस, एक छोटा सा टुकड़ा।|Bas ek chhota sa tukda
+10|Sulafat|N|.8|सालों बाद, भरी सभा में, जब द्रौपदी के लिए कोई नहीं उठा… तब वो एक टुकड़ा, लौट आया। इतनी लंबी साड़ी बनकर… कि खींचने वाला, थक गया।|Saalon baad bhari sabha mein jab Draupadi ke liye koi nahi utha tab wo ek tukda laut aaya itni lambi saree bankar ki kheenchne waala thak gaya
+11|Charon|K|1.3|ऋणमेतत् प्रवृद्धं मे, हृदयान्नापसर्पति। ये क़र्ज़, बढ़ता ही जा रहा है… मेरे दिल से, उतरता ही नहीं।|_ _ _ _ Ye karz badhta hi ja raha hai mere dil se utarta hi nahi
+12|Sulafat|N|.7|फिर, मेरी शादी का दिन आया। मैं तैयार होकर बाहर आई… तो माँ, मुझे देखती रह गईं।|Phir meri shaadi ka din aaya main taiyaar hokar bahar aayi toh Maa mujhe dekhti reh gayi
+13|Gacrux|M|1.0|ये… ये साड़ी तो, फटी हुई थी।|Ye ye saree toh phati hui thi
+14|Sulafat|S|1.2|नहीं माँ… आज ये, पूरी हो गई।|Nahi Maa aaj ye poori ho gayi
+15|Sulafat|N|1.4|मैंने माँ की कटी हुई साड़ी में… अपना बचपन वाला लहँगा, जोड़ दिया था।|Maine Maa ki kati hui saree mein apna bachpan waala lehenga jod diya tha
+16|Sulafat|N|3.2|आपकी माँ ने, आपके लिए क्या छोड़ा? आज, उनसे पूछिए। और कमेंट में लिखिए… उन्होंने क्या कहा।|Aapki Maa ne aapke liye kya chhoda? aaj unse poochiye aur comment mein likhiye unhone kya kaha

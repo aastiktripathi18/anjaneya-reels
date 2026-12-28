@@ -1,0 +1,10 @@
+00|Achird|N|.5|नारद ने पूछा… प्रभु, आपका सबसे बड़ा भक्त कौन है? उन्हें लगा, जवाब… उनका नाम होगा।|Narad ne poocha Prabhu aapka sabse bada bhakt kaun hai? unhe laga jawaab unka naam hoga
+01|Charon|K|.7|एक किसान।|Ek kisaan
+02|Achird|N|.4|नारद उस किसान को देखने गए। दिन भर में, उसने भगवान का नाम लिया… बस, तीन बार।|Narad us kisaan ko dekhne gaye din bhar mein usne Bhagwan ka naam liya bas teen baar
+03|Puck|A|.6|तीन बार? और मैं… दिन भर जपता हूँ!|Teen baar? aur main din bhar japta hoon!
+04|Charon|K|.6|ये तेल का कटोरा लो। पूरी पृथ्वी का चक्कर लगाओ। पर एक बूँद भी… ना गिरे।|Ye tel ka katora lo poori prithvi ka chakkar lagao par ek boond bhi na gire
+05|Achird|N|.5|नारद लौटे। एक बूँद भी, नहीं गिरी।|Narad laute ek boond bhi nahi giri
+06|Charon|K|.9|बहुत अच्छे। और इस बीच… मेरा नाम, कितनी बार लिया?|Bahut achhe aur is beech mera naam kitni baar liya?
+07|Puck|A|.8|एक… एक बार भी नहीं। ध्यान तो, कटोरे पर था।|Ek ek baar bhi nahi dhyaan toh katore par tha
+08|Charon|K|1.0|तुम्हारे पास, एक कटोरा था। उसके सिर पर… पूरा घर है। फिर भी वो मुझे, तीन बार याद करता है।|Tumhare paas ek katora tha uske sir par poora ghar hai phir bhi wo mujhe teen baar yaad karta hai
+09|Achird|N|3.0|आपके सिर पर भी, कितना कुछ है। फिर भी आज… कमेंट में, अपने भगवान का नाम लिख दीजिए।|Aapke sir par bhi kitna kuchh hai phir bhi aaj comment mein apne Bhagwan ka naam likh dijiye

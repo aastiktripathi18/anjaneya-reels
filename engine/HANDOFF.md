@@ -90,3 +90,8 @@ Owner first liked it; reels from 18 Dec were briefly in this format (parinam …
 - specs/all.json per reel: base `_gita` (कृष्ण, peacock-feather avatar, scr-player.png) or `_hanuman` (हनुमान जी, gada avatar, scr-japalive.png); msgs = [line, side(me|k|shloka|app), emph-map or shloka ref].
 - Sound: santoor bed, ping at 0, key taps while typing, swipe on send, pop on reply, ghanta on shloka, shimmer on app card. No dholak.
 - Owner asked to keep trying new styles in between — alternate an experimental format every few days.
+
+## Chibi story films (Dec 2026)
+Code: engine/chibi. Runs from /home/claude/anime/chibi with the `_*.py` files beside build.py.
+1. `prep.sh PROJ` (voices -> timing), 2. write `_PROJ.py` with `S(...)` shots, 3. `sheetd.sh PROJ` (stills sheet), 4. `mk.sh PROJ OUT` (music, mix, render).
+`_props.py` holds the shared cast (Karna, Hanuman, Sheru, Narad...), places and props. `land()` in build.py makes the 16:9 long video.

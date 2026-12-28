@@ -1,0 +1,49 @@
+00|Achird|N|.9|कर्ण के पास… जीने के लिए, बस पाँच मिनट बचे थे।|Karna ke paas jeene ke liye bas paanch minute bache the
+01|Achird|N|.8|रथ का पहिया, ज़मीन में धँस चुका था। सामने अर्जुन था। और धनुष पर… आख़िरी बाण।|Rath ka pahiya zameen mein dhans chuka tha saamne Arjun tha aur dhanush par aakhri baan
+02|Achird|N|.8|कर्ण ने नीचे उतरकर, पहिया पकड़ा। पर उस दिन जो धँस रहा था… वो सिर्फ़ पहिया नहीं था। वो, उसकी पूरी ज़िंदगी थी।|Karna ne neeche utarkar pahiya pakda par us din jo dhans raha tha wo sirf pahiya nahi tha wo uski poori zindagi thi
+03|Achird|N|.8|ये कहानी, उन्हीं पाँच मिनटों की है। हर मिनट… एक दरवाज़ा खोलेगा। और आख़िरी दरवाज़े के पीछे है वो जवाब… जो कर्ण, सारी उम्र ढूँढता रहा।|Ye kahani unhi paanch minuton ki hai har minute ek darwaaza kholega aur aakhri darwaaze ke peechhe hai wo jawaab jo Karna saari umar dhoondhta raha
+04|Orus|Q|1.6|मैंने आख़िर… ग़लत क्या किया?|Maine aakhir galat kya kiya?
+05|Achird|N|1.0|पाँचवाँ मिनट। पहला दरवाज़ा… एक नदी।|Paanchva minute pehla darwaaza ek nadi
+06|Achird|N|.7|एक लड़की, काँपते हाथों से, एक टोकरी पानी में छोड़ रही थी। टोकरी में, एक बच्चा था। सोने का कवच। सोने के कुंडल।|Ek ladki kaanpte haathon se ek tokri paani mein chhod rahi thi tokri mein ek bachcha tha sone ka kavach sone ke kundal
+07|Vindemiatrix|U|1.0|जहाँ भी रहना… जीते रहना।|Jahan bhi rehna jeete rehna
+08|Achird|N|.7|वो लड़की, कुंती थी। और वो बच्चा… सूर्य का बेटा। पर ये बात, कुंती ने किसी को नहीं बताई।|Wo ladki Kunti thi aur wo bachcha Surya ka beta par ye baat Kunti ne kisi ko nahi batayi
+09|Achird|N|1.4|टोकरी, एक सारथी को मिली। अधिरथ। उनकी पत्नी राधा ने, बच्चे को सीने से लगा लिया। और इस तरह… एक राजकुमार, सारथी का बेटा बन गया।|Tokri ek saarthi ko mili Adhirath unki patni Radha ne bachche ko seene se laga liya aur is tarah ek rajkumar saarthi ka beta ban gaya
+10|Achird|N|1.0|चौथा मिनट। दूसरा दरवाज़ा… एक मैदान।|Chautha minute doosra darwaaza ek maidaan
+11|Achird|N|.6|अर्जुन के करतब पर, पूरी भीड़ तालियाँ बजा रही थी। तभी, एक आवाज़ आई।|Arjun ke kartab par poori bheed taaliyan baja rahi thi tabhi ek aawaaz aayi
+12|Orus|Q|.7|ये सब… मैं भी कर सकता हूँ।|Ye sab main bhi kar sakta hoon
+13|Achird|N|.6|और उसने कर दिखाया। हर करतब। पर तालियों की जगह… एक सवाल आया।|Aur usne kar dikhaya har kartab par taaliyon ki jagah ek sawaal aaya
+14|Fenrir|L|1.0|पहले ये बताओ… तुम किसके बेटे हो?|Pehle ye batao tum kiske bete ho?
+15|Achird|N|.9|कर्ण का सिर झुक गया। वहीं, थोड़ी दूर… कुंती बैठी थी। वो सब जानती थी। पर… चुप रही।|Karna ka sir jhuk gaya wahin thodi door Kunti baithi thi wo sab jaanti thi par chup rahi
+16|Achird|N|.5|तब, एक आदमी उठा। दुर्योधन।|Tab ek aadmi utha Duryodhan
+17|Algenib|D|.9|आज से ये… अंग देश का राजा है। और मेरा दोस्त।|Aaj se ye Ang desh ka raja hai aur mera dost
+18|Achird|N|1.6|जिस दिन पूरी दुनिया ने हाथ छोड़ा… उस दिन, एक हाथ ने पकड़ा। बस, वो हाथ… ग़लत आदमी का था।|Jis din poori duniya ne haath chhoda us din ek haath ne pakda bas wo haath galat aadmi ka tha
+19|Achird|N|1.0|तीसरा मिनट। तीसरा दरवाज़ा… दो श्राप।|Teesra minute teesra darwaaza do shraap
+20|Achird|N|.7|कर्ण को, सबसे बड़ा अस्त्र सीखना था। पर परशुराम, सिर्फ़ ब्राह्मणों को सिखाते थे। तो कर्ण ने कह दिया… मैं ब्राह्मण हूँ।|Karna ko sabse bada astra seekhna tha par Parashuram sirf Brahmanon ko sikhate the toh Karna ne keh diya main Brahman hoon
+21|Achird|N|.8|एक दिन गुरु, उसकी गोद में सिर रखकर सो रहे थे। एक कीड़ा, कर्ण के पैर में काटने लगा। दर्द बढ़ता गया। पर वो हिला नहीं… कि कहीं, गुरु की नींद ना टूट जाए।|Ek din guru uski god mein sir rakhkar so rahe the ek keeda Karna ke pair mein kaatne laga dard badhta gaya par wo hila nahi ki kahin guru ki neend na toot jaye
+22|Achird|N|.6|परशुराम जागे… और समझ गए। इतना दर्द, चुपचाप सहने वाला… ब्राह्मण नहीं हो सकता।|Parashuram jaage aur samajh gaye itna dard chupchaap sehne waala Brahman nahi ho sakta
+23|Fenrir|P|1.0|जिस विद्या के लिए, तूने झूठ बोला… ज़रूरत के वक़्त, वही भूल जाएगा!|Jis vidya ke liye tune jhooth bola zaroorat ke waqt wahi bhool jayega!
+24|Achird|N|1.0|दूसरा श्राप, एक ब्राह्मण का था, जिसकी गाय, ग़लती से कर्ण के बाण से मारी गई थी। उसने कहा… लड़ाई के बीच, धरती तेरा पहिया निगल लेगी।|Doosra shraap ek Brahman ka tha jiski gaay galti se Karna ke baan se maari gayi thi usne kaha ladai ke beech dharti tera pahiya nigal legi
+25|Achird|N|1.6|और आज… दोनों श्राप, एक साथ लौट आए थे।|Aur aaj dono shraap ek saath laut aaye the
+26|Achird|N|1.0|दूसरा मिनट। चौथा दरवाज़ा… एक भिखारी।|Doosra minute chautha darwaaza ek bhikhaari
+27|Achird|N|.7|कर्ण का एक नियम था। सूर्य की पूजा के बाद, कोई कुछ भी माँगे… वो मना नहीं करता था। ये बात, इंद्र जानते थे। और एक दिन, वो भिखारी बनकर आ गए।|Karna ka ek niyam tha Surya ki pooja ke baad koi kuchh bhi maange wo mana nahi karta tha ye baat Indra jaante the aur ek din wo bhikhaari bankar aa gaye
+28|Fenrir|I|.8|अपना कवच, और कुंडल… मुझे दे दो।|Apna kavach aur kundal mujhe de do
+29|Achird|N|.8|कर्ण जानता था, सामने कौन है। वो ये भी जानता था… कि कवच देने का मतलब, मौत है। फिर भी, वो मुस्कुराया।|Karna jaanta tha saamne kaun hai wo ye bhi jaanta tha ki kavach dene ka matlab maut hai phir bhi wo muskuraya
+30|Orus|Q|1.0|जो माँगने आया है… वो ख़ाली हाथ, नहीं जाएगा।|Jo maangne aaya hai wo khaali haath nahi jayega
+31|Achird|N|1.6|और उसने, अपने शरीर से, कवच उतारकर दे दिया।|Aur usne apne shareer se kavach utaarkar de diya
+32|Achird|N|1.0|आख़िरी मिनट। पाँचवाँ दरवाज़ा… माँ।|Aakhri minute paanchva darwaaza Maa
+33|Achird|N|.6|युद्ध से ठीक पहले, कुंती उसके पास आई। और पहली बार… सच कहा।|Yuddh se theek pehle Kunti uske paas aayi aur pehli baar sach kaha
+34|Vindemiatrix|U|1.0|तू राधा का नहीं… मेरा बेटा है। पांडव, तेरे भाई हैं। लौट आ।|Tu Radha ka nahi mera beta hai Pandav tere bhai hain laut aa
+35|Achird|N|.8|जिस एक शब्द के लिए, वो सारी ज़िंदगी तरसा था… वो आज मिला। बहुत… देर से।|Jis ek shabd ke liye wo saari zindagi tarsa tha wo aaj mila bahut der se
+36|Orus|Q|1.8|जब सबने मुझे छोड़ा था… तब दुर्योधन खड़ा था। मैं उसे नहीं छोड़ सकता। पर माँ… तेरे पाँच बेटे, ज़िंदा रहेंगे। अर्जुन… या मैं।|Jab sabne mujhe chhoda tha tab Duryodhan khada tha main use nahi chhod sakta par Maa tere paanch bete zinda rahenge Arjun ya main
+37|Achird|N|.8|और अब, वक़्त ख़त्म था। पहिया नहीं निकला। मंत्र, याद नहीं आया। कर्ण ने, अर्जुन की तरफ़ हाथ उठाया।|Aur ab waqt khatam tha pahiya nahi nikla mantra yaad nahi aaya Karna ne Arjun ki taraf haath uthaya
+38|Orus|Q|1.0|रुको, अर्जुन! निहत्थे पर वार करना… धर्म नहीं है।|Ruko Arjun! nihatthe par vaar karna dharm nahi hai
+39|Achird|N|.7|और तब… रथ से, एक आवाज़ आई।|Aur tab rath se ek aawaaz aayi
+40|Charon|K|.8|धर्म? जब भरी सभा में, द्रौपदी रो रही थी… तब तुम्हारा धर्म कहाँ था, कर्ण?|Dharm? jab bhari sabha mein Draupadi ro rahi thi tab tumhara dharm kahan tha Karna?
+41|Charon|K|1.4|जब अकेले अभिमन्यु को, सबने घेरकर मारा… क्व ते धर्मस्तदा गतः। तब, तुम्हारा धर्म कहाँ गया था?|Jab akele Abhimanyu ko sabne gherkar maara _ _ _ _ tab tumhara dharm kahan gaya tha?
+42|Achird|N|1.2|महाभारत कहती है… कर्ण ने, कोई जवाब नहीं दिया। उसका सिर, शर्म से झुक गया।|Mahabharat kehti hai Karna ne koi jawaab nahi diya uska sir sharm se jhuk gaya
+43|Achird|N|1.6|और यही था, वो जवाब। कर्ण, जन्म से नहीं हारा। श्राप से नहीं हारा। पहिये से भी नहीं। वो उस दिन हारा था… जिस दिन भरी सभा में, उसने ग़लत का साथ दिया। क्योंकि ग़लत करने वाला… उसका दोस्त था।|Aur yahi tha wo jawaab Karna janm se nahi haara shraap se nahi haara pahiye se bhi nahi wo us din haara tha jis din bhari sabha mein usne galat ka saath diya kyunki galat karne waala uska dost tha
+44|Achird|N|1.4|बाण चला। सूरज डूब रहा था। कहते हैं… कर्ण के शरीर से एक रोशनी निकली, और सूर्य में मिल गई।|Baan chala sooraj doob raha tha kehte hain Karna ke shareer se ek roshni nikli aur Surya mein mil gayi
+45|Achird|N|1.2|युद्ध के बाद, कुंती ने, पांडवों को सच बताया। जिसे वो सारी उम्र, दुश्मन समझते रहे… वो उनका, सबसे बड़ा भाई था।|Yuddh ke baad Kunti ne Pandavon ko sach bataya jise wo saari umar dushman samajhte rahe wo unka sabse bada bhai tha
+46|Achird|N|1.2|हम सबकी ज़िंदगी में, एक दुर्योधन होता है। वो, जिसने हमारा साथ तब दिया… जब कोई नहीं था। उसका एहसान, कभी मत भूलिए। पर जिस दिन वो ग़लत हो… उसे रोकिए। दोस्ती, हर बात में साथ देना नहीं है। दोस्ती… सही वक़्त पर, रोक लेना है।|Hum sabki zindagi mein ek Duryodhan hota hai wo jisne hamara saath tab diya jab koi nahi tha uska ehsaan kabhi mat bhooliye par jis din wo galat ho use rokiye dosti har baat mein saath dena nahi hai dosti sahi waqt par rok lena hai
+47|Achird|N|1.0|अब, आप बताइए। कर्ण की जगह, आप होते… तो दुर्योधन को छोड़ देते? कमेंट में, सिर्फ़ एक शब्द लिखिए। हाँ… या ना।|Ab aap bataiye Karna ki jagah aap hote toh Duryodhan ko chhod dete? comment mein sirf ek shabd likhiye haan ya na
+48|Achird|N|4.0|और अगर ये कहानी, दिल तक पहुँची हो… तो चैनल को सब्सक्राइब कीजिए। अगली कहानी में… एक और दरवाज़ा खोलेंगे।|Aur agar ye kahani dil tak pahunchi ho toh channel ko subscribe kijiye agli kahani mein ek aur darwaaza kholenge
