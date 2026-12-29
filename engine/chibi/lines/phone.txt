@@ -1,0 +1,15 @@
+00|Achird|N|.7|मेरा बेटा… मेरे सामने बैठकर, मुझे फ़ोन कर रहा था।|Mera beta mere saamne baithkar mujhe phone kar raha tha
+01|Achird|N|.6|सोफ़े पर, हम दोनों थे। बीच में, बस एक हाथ की दूरी। और मेरे फ़ोन पर… उसी का कॉल।|Sofe par hum dono the beech mein bas ek haath ki doori aur mere phone par usi ka call
+02|Achird|S|.5|क्या हुआ? मैं तो यहीं हूँ।|Kya hua? main toh yahin hoon
+03|Leda|C|1.0|पापा, आप सिर्फ़ फ़ोन पर जवाब देते हो ना?|Papa aap sirf phone par jawaab dete ho na?
+04|Achird|N|.7|मैं कुछ बोल नहीं पाया। एक मैसेज, एक रील, फिर एक और रील… और वो कब से, मुझे आवाज़ दे रहा था।|Main kuchh bol nahi paaya ek message ek reel phir ek aur reel aur wo kab se mujhe aawaaz de raha tha
+05|Achird|N|.6|उस रात, मुझे राजा भरत याद आए।|Us raat mujhe Raja Bharat yaad aaye
+06|Achird|N|.6|उन्होंने पूरा राज छोड़ दिया था। महल, परिवार, सब कुछ… सिर्फ़ ईश्वर के लिए।|Unhone poora raaj chhod diya tha mahal parivaar sab kuchh sirf Ishwar ke liye
+07|Achird|N|.6|फिर एक दिन, नदी में बहता हुआ, हिरण का एक बच्चा मिला। उन्होंने, उसे बचा लिया।|Phir ek din nadi mein behta hua hiran ka ek bachcha mila unhone use bacha liya
+08|Achird|N|.6|पहले, थोड़ी सी देखभाल। फिर, थोड़ा और वक़्त। और फिर… हर साँस में, बस वही हिरण।|Pehle thodi si dekhbhaal phir thoda aur waqt aur phir har saans mein bas wahi hiran
+09|Achird|N|1.0|जिसने पूरा राज छोड़ दिया, वो एक हिरण में अटक गया। आख़िरी साँस में भी, नज़र ईश्वर पर नहीं… हिरण पर थी।|Jisne poora raaj chhod diya wo ek hiran mein atak gaya aakhri saans mein bhi nazar Ishwar par nahi hiran par thi
+10|Achird|N|1.0|हमारा हिरण… अब जेब में रहता है।|Hamara hiran ab jeb mein rehta hai
+11|Achird|N|.6|मैंने फ़ोन, दूसरे कमरे में रख दिया। और उसके पास, जाकर बैठ गया।|Maine phone doosre kamre mein rakh diya aur uske paas jaakar baith gaya
+12|Achird|S|.5|हाँ, अब बताओ। क्या कह रहे थे?|Haan ab batao kya keh rahe the?
+13|Leda|C|1.2|कुछ नहीं पापा… बस, आप चाहिए थे।|Kuchh nahi Papa bas aap chahiye the
+14|Achird|N|2.8|आज रात एक घंटा, फ़ोन दूसरे कमरे में। और ये उसे भेज दीजिए… जिसका हिरण, जेब में रहता है।|Aaj raat ek ghanta phone doosre kamre mein aur ye use bhej dijiye jiska hiran jeb mein rehta hai

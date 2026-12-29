@@ -1,0 +1,10 @@
+00|Achird|N|.6|गणेश जी ने, अपना ही दाँत तोड़ दिया। क्योंकि लिखते लिखते… क़लम टूट गई थी।|Ganesh ji ne apna hi daant tod diya kyunki likhte likhte kalam toot gayi thi
+01|Achird|N|.5|वेदव्यास को, महाभारत लिखवानी थी। एक लाख श्लोक। तो वो पहुँचे, गणेश जी के पास।|Vedvyas ko Mahabharat likhwani thi ek laakh shlok toh wo pahunche Ganesh ji ke paas
+02|Puck|G|.5|लिखूँगा। पर मेरी क़लम, एक पल भी नहीं रुकेगी।|Likhunga par meri kalam ek pal bhi nahi rukegi
+03|Iapetus|V|.6|ठीक है। पर बिना समझे, एक अक्षर मत लिखना।|Theek hai par bina samjhe ek akshar mat likhna
+04|Achird|N|.6|डील पक्की। जब व्यास जी को सोचना होता, वो एक कठिन श्लोक बोल देते। गणेश जी अटकते… और व्यास जी, अगला तैयार कर लेते।|Deal pakki jab Vyas ji ko sochna hota wo ek kathin shlok bol dete Ganesh ji atakte aur Vyas ji agla taiyaar kar lete
+05|Achird|N|.7|फिर एक दिन… कटाक। क़लम, टूट गई।|Phir ek din kataak kalam toot gayi
+06|Achird|N|.8|रुकते, तो वचन टूटता। तो उन्होंने, अपना दाँत तोड़ा… और उसी से, लिखते रहे।|Rukte toh vachan toot-ta toh unhone apna daant toda aur usi se likhte rahe
+07|Achird|N|.8|तभी तो उनका नाम है… एकदंत।|Tabhi toh unka naam hai Ekdant
+08|Achird|N|.8|और हम? पेन नहीं मिला… तो पढ़ाई, कल से।|Aur hum? pen nahi mila toh padhai kal se
+09|Achird|N|2.8|ये उस दोस्त को भेजिए… जो हर बार, सोमवार से शुरू करता है।|Ye us dost ko bhejiye jo har baar Somvaar se shuru karta hai

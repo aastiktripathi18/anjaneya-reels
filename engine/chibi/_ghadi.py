@@ -1,0 +1,43 @@
+# das minute peechhe
+GH = lambda mm, r_=130, x=300, y=790: (lambda c, t, k, t0: ghadip(c, x, y, r_, 4, mm, t))
+def gharg(c, t): ghar(c, t); c.rectangle(-900, 560, 1310, 480); lin(c, 0, 200, 0, 1420, [(0, '#F7E3C0', 1), (1, '#F2C79A', 1)]); c.fill()
+def ghargn(c, t): gharg(c, t); c.rectangle(-900, -600, 2900, 3400); c.set_source_rgba(.1, .08, .25, .5); c.fill()
+BG['gharg'] = gharg; BG['ghargn'] = ghargn
+def big_(mm, swing=1): return lambda c, t, k, t0: (glow(c, 540, 1010, 620, '#FFE9B0', .5), ghadip(c, 540, 1060, 240, 4, mm(t, t0) if callable(mm) else mm, t, swing))
+S(0, 'gharg', 1190, 1.2, [A('dada', 640, 'soft', look=(-.7, -.6), s=1.1, pose=dict(armL=2.4))], pre=GH(40, 140, 310, 1000), pill=[('Hamesha 10 minute peechhe', 68, 330)], still=1)
+S(w(0, 4) - .1, 'gharg', 1130, 1.25, [], post=big_(lambda t, t0: 50 - 10 * sm((t - t0 - .3) / .9)), pill=[('Hamesha 10 minute peechhe', 68, 330)], still=1)
+S(w(0, 11) - .1, 'gharg', 1190, 1.35, [A('pota', 330, 'flat', look=(.6, -.4), pose=dict(armR=-1.0)), A('dada', 750, 'shock', look=(-.6, 0), pose=dict(armL=1.5))], pill=[('Theek mat karna!', 72, 330, w(0, 13))])
+S(ST[1] - .3, 'gaon', 1210, 1.15, [A('potak', (120, 420), 'happy', s=.95, walk=1, look=(.6, 0)), A('dada', 800, 'happy', look=(-.7, .1), pose=dict(armL=1.2))], fade=.4, pill=[('Dadaji ka gaon', 58, -330)])
+S(w(1, 9) - .1, 'gaond', 1290, 1.0, [], post=lambda c, t, k, t0: bus(c, 560, 1660, .95, t * 3), pill=[('Bus: 5 baje', 76, 330)], fade=.3)
+S(ST[2] - .2, 'gharg', 1190, 1.35, [A('dada', 740, 'happy', talk_='D', look=(-.6, 0)), A('potak', 330, 'ok', look=(.6, -.2), s=.98)], pre=GH(40, 85, 540, 850), fade=.3)
+S(w(2, 5) - .1, 'gharg', 1175, 1.75, [A('dada', 540, 'happy', talk_='D', look=(-.4, .1), pose=dict(armL=1.25))], post=lambda c, t, k, t0: chai(c, 404, 1300, .95, t), pill=[('Chai bahaana thi', 60, -330)])
+SH[-1][5]['pill'] = []
+S(ST[3] - .2, 'gaond', 1270, 1.05, [A('potak', (60, 520), 'shock', s=.95, pose=dict(armL=1.0 , armR=-1.0), look=(.7, 0), walk=1)], pre=lambda c, t, k, t0: bus(c, lerp(760, 980, k), 1600, .8, t * 6), fade=.3)
+S(w(3, 8) - .1, 'gaond', 1190, 1.3, [A('dada', 540, 'joycry', look=(-.4, 0), pose=dict(armR=-2.5))], post=lambda c, t, k, t0: None, fade=.3)
+SH[-1][5]['pre'] = lambda c, t, k, t0: None
+S(w(3, 11) - .05, 'gaond', 1290, .85, [], post=lambda c, t, k, t0: put(c, 540, dada, t, ex(mouth='smile', brow=-.6, tears=.6), dict(armR=-2.4 + .35 * math.sin(t * 6)), s=lerp(.95, .5, sm(k)), y=1640 - 90 * sm(k)))
+S(ST[4] - .3, 'office', 1185, 1.55, [A('pota', 540, 'flat', look=(0, .7), y=1580)], post=lambda c, t, k, t0: (table(c, 140, 940, 1510), FS(c, 400, 1380, 280, 150, 10, '#3A4254', 6)), fade=.5)
+S(w(4, 3) - .1, 'office', 1180, 1.7, [A('pota', 540, 'sad', look=(.4, .2))], pill=[('Chhuttiyan kam', 64, 330)])
+S(w(4, 7) - .1, 'gaond', 1240, 1.15, [], post=lambda c, t, k, t0: (chaarpai(c, 260, 820, 1500), chai(c, 540, 1434, 1.0, t), glow(c, 540, 1420, 380, '#FFE08A', .35)), pre=lambda c, t, k, t0: vig_(c, .3), fade=.8, push=.06)
+S(ST[5] - .3, 'ghargn', 1190, 1.3, [A('pota', 620, 'cry', look=(-.6, -.6), pose=dict(armL=2.3))], pre=GH(40, 130, 320, 960), fade=.6)
+S(w(5, 8) - .1, 'ghargn', 1190, 1.7, [A('pota', 540, 'shock', look=(0, .6), pose=dict(armL=-.5, armR=.5), tears=.5)], post=lambda c, t, k, t0: (c.save(), c.translate(540, 1370), FS(c, -90, -100, 180, 210, 30, '#7A4524', 7), FS(c, -58, -40, 116, 70, 4, '#F6E6BE', 4), c.restore()))
+S(ST[6] - .2, 'ghargn', 1190, 1.2, [], post=parchi, fade=.4)
+S(ST[7] - .4, 'ghargn', 1165, 1.95, [A('pota', 540, 'cry', look=(.2, -.3))], fade=.3)
+S(w(7, 2) - .1, 'gharg', 1130, 1.25, [], post=big_(40), pre=lambda c, t, k, t0: None, fade=.4)
+S(ST[8] - .3, 'gaond', 1260, 1.05, [A('gopi1', 170, 'cry', look=(.7, 0), s=.95), A('gopi2', 380, 'cry', look=(.7, 0), s=.95)], pre=lambda c, t, k, t0: None, post=lambda c, t, k, t0: (lambda X: (put(c, X, krishna, t, ex(brow=-.6, mouth='smile', look=(-.7, 0)), dict(shadow=0), s=.66, y=1540), rath(c, X, 1640, 1.05, t, spin=t * 2)))(lerp(760, 820, k)), fade=.7, pill=[('Krishna ki vidaai', 62, -330)])
+S(w(8, 8) - .1, 'gaond', 1190, 1.25, [A('gopi1', 540, 'cry', look=(.5, 0), s=1.1), A('gopi2', 250, 'cry', look=(.6, 0), s=1.0), A('gopi3', 840, 'cry', look=(.3, 0), s=1.0)])
+S(ST[9] - .3, 'void', 1130, 1.0, [A('gopi1', 540, 'cry', talk_='U', s=1.35, y=1720, look=(0, -.7), pose=dict(clasp=1, armL=-.4, armR=.4))], fade=.5, ov=lambda o, t, k, t0: place(o, verse(t, 9, [['अहो', 'विधातस्तव'], ['न', 'क्वचिद्', 'दया']], 'Shrimad Bhagavatam 10.39.19', '', 999), 190))
+S(w(9, 5) - .1, 'gaond', 1165, 1.85, [A('gopi1', 540, 'cry', talk_='U', look=(.2, -.6))], fade=.4)
+S(w(9, 12) - .1, 'gaond', 1200, 1.3, [A('krishna', 340, 'happy', look=(.6, 0)), A('gopi1', 740, 'happy', look=(-.6, 0), talk_='U')], pre=lambda c, t, k, t0: glow(c, 540, 1200, 700, '#FFE9B0', .5), fade=.4)
+S(w(9, 15) - .1, 'gaond', 1260, 1.05, [A('gopi1', 200, 'cry', look=(.8, 0), s=.95)], post=lambda c, t, k, t0: (lambda X: (put(c, X, krishna, t, ex(brow=-.6, mouth='flat', look=(-.7, 0)), dict(shadow=0), s=.5, y=1560), rath(c, X, 1636, .8, t, spin=t * 4)))(lerp(760, 940, k)), fade=.4)
+def dhool(c, t, k, t0): X = lerp(700, 900, k); s_ = lerp(.45, .15, sm(k)); rath(c, X, 1500, s_, t, spin=t * 4); [(ell(c, X - 60 - 120 * a, 1490 - 46 * b, 40 + 40 * d, 24 + 20 * d), c.set_source_rgba(*rgb('#E8C49A', .5 * (1 - .8 * sm(k)))), c.fill()) for a, b, d in RND[:16]]
+S(ST[10] - .3, 'gaond', 1250, 1.0, [A('gopi2', 160, 'cry', look=(.8, 0), s=.9), A('gopi1', 380, 'cry', look=(.8, 0), s=.9)], post=dhool, fade=.4, push=.05)
+S(ST[11] - .4, 'gharg', 1190, 1.25, [A('pota', 640, 'joycry', look=(-.6, -.5), pose=dict(armL=2.3))], pre=GH(40, 140, 310, 1000), fade=.7, pill=[('10 minute peechhe', 72, 330, w(11, 6))])
+S(ST[12] - .3, 'gaon', 1200, 1.25, [A('pota', 330, 'happy', look=(.6, 0)), A('dadi', 750, 'happy', look=(-.6, 0), pose=dict(armL=1.0))], post=lambda c, t, k, t0: chai(c, 545, 1410, .9, t), fade=.5)
+S(w(12, 8) - .1, 'gaon', 1185, 1.5, [A('pota', 350, 'soft', look=(.6, 0)), A('dadi', 730, 'joycry', look=(-.6, 0))], pill=[('10 minute aur baithiye ❤', 68, 330)])
+def EN_(t, **o): S(t, 'gharg', 1190, 1.2, [A('dada', 330, 'happy', look=(.6, 0)), A('pota', 760, 'joycry', look=(-.6, 0))], pre=GH(40, 85, 545, 930), post=lambda c, t, k, t0: (chai(c, 470, 1430, .7, t), chai(c, 624, 1430, .7, t + 1)), **o)
+EN_(ST[13] - .4, fade=.6, pill=[('Ye use bhejiye', 72, 340)]); EN_(w(13, 9) - .1, pill=[('"Jaldi mein hoon"', 78, 340)]); EN_(EN[13] + .15, ov=lambda o, t, k, t0: cards(o, t, t0))
+def cues():
+    dump('Das minute peechhe', [*[q(.3 + i * .5, 'tock', .4) for i in range(7)], q(ST[1], 'chimes', .35), q(w(1, 9), 'bell', .4), q(ST[3], 'swipe', .4), q(w(4, 7), 'wind', .3), *[q(ST[5] + i * .6, 'tock', .25) for i in range(4)], q(ST[6] - .1, 'heartbeat', .5), *[q(ST[7] + .6 + i * .5, 'tock', .4) for i in range(4)], q(ST[8] - .2, 'chimes', .35), q(ST[9] - .2, 'ghanta', .5), q(ST[10], 'wind', .35), q(w(11, 6), 'bell', .35), q(w(12, 8), 'chimes', .4), q(EN[13] + .2, 'chimes', .4)],
+        [bed_('ghadi', 0, None, -30, .2, 1.5), bed_('om', ST[9] - .3, w(9, 5), -33), bed_('bansuri', ST[8] - .2, ST[11] - .3, -32, .8, 1.2), bed_('bansuri', ST[12], None, -34, .8, 1.5)], ['Shrimad Bhagavatam 10.39'])
+MUS = (60, 0, [(0, .55, .15, .1), (1, .65, .25, .3), (3, .55, .35, .25), (4, .35, .5, 0), (6, .3, .55, 0), (8, .45, .5, .2), (9, .4, .6, .2), (11, .55, .45, .25), (12, .65, .5, .4), (13, .7, .6, .5)])

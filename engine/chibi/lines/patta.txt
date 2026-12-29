@@ -1,0 +1,14 @@
+00|Achird|N|.7|महल का सारा सोना, एक तरफ़। और दूसरी तरफ़… बस, एक पत्ता। और पत्ता, जीत गया।|Mahal ka saara sona ek taraf aur doosri taraf bas ek patta aur patta jeet gaya
+01|Achird|N|.6|उस दिन, मेरा जन्मदिन था। दफ़्तर से घड़ी मिली। दोस्तों से जूते। सब, महँगा।|Us din mera janmdin tha daftar se ghadi mili doston se joote sab mehenga
+02|Achird|N|.6|और मेरी बेटी ने दिया… एक मुड़ा हुआ काग़ज़।|Aur meri beti ne diya ek muda hua kaagaz
+03|Achird|N|.9|मैंने जल्दी में, उसे जेब में रख लिया। वो बस… मुझे देखती रही।|Maine jaldi mein use jeb mein rakh liya wo bas mujhe dekhti rahi
+04|Achird|N|.6|उस रात, माँ ने एक कहानी सुनाई।|Us raat Maa ne ek kahani sunayi
+05|Achird|N|.6|सत्यभामा को घमंड था… कि वो कृष्ण को, सोने से तौल सकती हैं।|Satyabhama ko ghamand tha ki wo Krishna ko sone se taul sakti hain
+06|Achird|N|.8|तराज़ू लगा। एक तरफ़, कृष्ण। दूसरी तरफ़ हार, कंगन, पूरा ख़ज़ाना। पलड़ा… हिला तक नहीं।|Taraazu laga ek taraf Krishna doosri taraf haar kangan poora khazaana palda hila tak nahi
+07|Achird|N|.8|फिर रुक्मिणी आईं। उन्होंने, तुलसी का एक पत्ता रखा। बस… प्रेम से।|Phir Rukmini aayi unhone tulsi ka ek patta rakha bas prem se
+08|Achird|N|1.0|और पलड़ा… झुक गया।|Aur palda jhuk gaya
+09|Achird|N|.6|मैं उठा। जेब से, वो काग़ज़ निकाला।|Main utha jeb se wo kaagaz nikaala
+10|Achird|N|.6|अंदर, एक गुल्लक का चित्र था। और नीचे, लिखा था…|Andar ek gullak ka chitra tha aur neeche likha tha
+11|Leda|C|1.4|पापा, मेरे पास बारह रुपये हैं। आप… एक दिन की छुट्टी ले लो।|Papa mere paas baarah rupaye hain aap ek din ki chhutti le lo
+12|Achird|N|1.0|आज तक, इससे महँगा तोहफ़ा… मुझे नहीं मिला।|Aaj tak isse mehenga tohfa mujhe nahi mila
+13|Achird|N|2.8|ये उस पापा को भेजिए… जो आज भी, दफ़्तर में हैं।|Ye us Papa ko bhejiye jo aaj bhi daftar mein hain

@@ -1,0 +1,15 @@
+00|Achird|N|.8|दीदी का फ़्रिज खोला… तो अंदर चालीस चॉकलेट थीं। और वो तो कहती थी, उसे चॉकलेट… पसंद ही नहीं।|Didi ka fridge khola toh andar chaalis chocolate thi aur wo toh kehti thi use chocolate pasand hi nahi
+01|Achird|N|.6|बचपन में, पापा महीने में एक बार, दो चॉकलेट लाते थे। एक मेरी, एक दीदी की।|Bachpan mein Papa mahine mein ek baar do chocolate laate the ek meri ek Didi ki
+02|Sulafat|D|.6|मुझे चॉकलेट पसंद नहीं। तू खा ले।|Mujhe chocolate pasand nahi tu kha le
+03|Achird|N|.6|हर महीने, यही जवाब। और मैं, हर महीने… दोनों खा जाता था।|Har mahine yahi jawaab aur main har mahine dono kha jaata tha
+04|Achird|N|1.0|मैंने कभी देखा ही नहीं, कि वो रैपर फेंकती नहीं थी। सूँघकर… अपनी किताब में रख लेती थी।|Maine kabhi dekha hi nahi ki wo wrapper phenkti nahi thi soonghkar apni kitaab mein rakh leti thi
+05|Achird|N|.6|उस फ़्रिज के सामने खड़े खड़े, मुझे राजा रंतिदेव याद आए।|Us fridge ke saamne khade khade mujhe Raja Rantidev yaad aaye
+06|Achird|N|.6|अड़तालीस दिन से, भूखे प्यासे थे। उनचासवें दिन, थोड़ा सा खाना मिला।|Adtaalis din se bhookhe pyaase the unchaasven din thoda sa khaana mila
+07|Achird|N|.6|पहला निवाला उठाया ही था, कि एक भूखा आ गया। फिर दूसरा। फिर तीसरा। राजा, सबको देते गए।|Pehla niwaala uthaya hi tha ki ek bhookha aa gaya phir doosra phir teesra Raja sabko dete gaye
+08|Achird|N|.8|आख़िर में, बस थोड़ा सा पानी बचा। और तभी… एक प्यासा आ गया।|Aakhir mein bas thoda sa paani bacha aur tabhi ek pyaasa aa gaya
+09|Charon|R|.9|न कामयेऽहं, गतिमीश्वरात् पराम्। मुझे मोक्ष नहीं चाहिए… बस, इनका दुख मुझे मिल जाए।|_ _ _ _ Mujhe moksh nahi chahiye bas inka dukh mujhe mil jaaye
+10|Achird|N|.9|और वो पानी भी… दे दिया।|Aur wo paani bhi de diya
+11|Achird|S|.7|दीदी… तूने झूठ क्यों बोला था?|Didi tune jhooth kyun bola tha?
+12|Sulafat|D|1.1|झूठ कहाँ था रे? मुझे चॉकलेट से ज़्यादा… तुझे खाते हुए देखना, पसंद था।|Jhooth kahan tha re? mujhe chocolate se zyada tujhe khaate hue dekhna pasand tha
+13|Achird|N|.8|उस दिन, मैंने एक चॉकलेट के दो टुकड़े किए। और बड़ा वाला… दीदी को खिलाया।|Us din maine ek chocolate ke do tukde kiye aur bada waala Didi ko khilaya
+14|Achird|N|2.8|ये अपनी दीदी को भेजिए। और साथ में, बस इतना लिखिए… मुझे पता है, तुझे चॉकलेट पसंद थी।|Ye apni Didi ko bhejiye aur saath mein bas itna likhiye mujhe pata hai tujhe chocolate pasand thi

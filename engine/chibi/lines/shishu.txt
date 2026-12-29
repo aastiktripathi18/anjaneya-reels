@@ -1,0 +1,10 @@
+00|Achird|N|.6|भरी सभा में, एक आदमी कृष्ण को गालियाँ दे रहा था। और कृष्ण… बस, गिन रहे थे।|Bhari sabha mein ek aadmi Krishna ko gaaliyan de raha tha aur Krishna bas gin rahe the
+01|Achird|N|.5|शिशुपाल। कृष्ण की, अपनी बुआ का बेटा।|Shishupal Krishna ki apni bua ka beta
+02|Achird|N|.6|बुआ ने, बरसों पहले वचन ले लिया था… मेरे बेटे के, सौ अपराध माफ़ कर देना।|Bua ne barson pehle vachan le liya tha mere bete ke sau apraadh maaf kar dena
+03|Achird|N|.5|इकसठ। बासठ। तिरसठ। भीम का हाथ, गदा पर गया। कृष्ण ने, रोक दिया।|Iksath baasath tirsath Bheem ka haath gada par gaya Krishna ne rok diya
+04|Achird|N|.6|अट्ठानवे। निन्यानवे। सौ।|Atthaanve ninyaanve sau
+05|Algenib|D|.7|बस? इतना ही दम है, ग्वाले?|Bas? itna hi dam hai gwaale?
+06|Charon|K|.8|एक सौ एक।|Ek sau ek
+07|Achird|N|.8|और फिर… सुदर्शन चला।|Aur phir Sudarshan chala
+08|Achird|N|.7|माफ़ करना, कमज़ोरी नहीं है। पर गिनती रखना… ज़रूरी है।|Maaf karna kamzori nahi hai par ginti rakhna zaroori hai
+09|Achird|N|2.8|ये उस दोस्त को भेजिए, जो किसी को… एक सौ दसवीं बार, माफ़ करने जा रहा है।|Ye us dost ko bhejiye jo kisi ko ek sau dasveen baar maaf karne ja raha hai

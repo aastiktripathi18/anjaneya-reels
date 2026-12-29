@@ -21,7 +21,7 @@ def fam(n,dur):
     i=b.index("    for sd in (-1, 1): q_ = lambda d_: 225"); j=b.index("\n",i); b=b[:i]+"    [(rrect(c, x_, 588, 84, 400, 14), fs(c, '#C7603A', 5), [(c.move_to(x_ + d_, 604), c.line_to(x_ + d_, 974), c.set_source_rgba(*rgb('#A04A2A')), c.set_line_width(4), c.stroke()) for d_ in (28, 56)]) for x_ in (52, 314)]"+b[j:]
     if n=='papa':
         i=b.index("    rrect(c, 700, 640, 170, 210, 8)"); j=b.index("    if not mem: rrect(c, 930"); b=b[:i]+"    rrect(c, 700, 640, 170, 210, 8); fs(c, '#C9922A', 6); c.rectangle(718, 658, 134, 174); lin(c, 0, 658, 0, 832, [(0, '#F6B25A', 1), (1, '#FBE6B0', 1)]); c.fill(); ell(c, 785, 742, 30, 30); c.set_source_rgba(*rgb('#E8602E')); c.fill(); spath(c, [(718, 832), (745, 790), (775, 800), (812, 780), (852, 832)]); c.set_source_rgba(*rgb('#7A5A8A')); c.fill()\n"+b[j:]
-    open(D+n+'.py','w').write(p+f"\nSKIP=(); LOWCAP=(); DUR={dur}\n"+R('_hl_common.py').replace("if w['line'] == ln]:","if w['line'] == ln and w['r'] != '_']:")+h+ja+b+R('_fam.py')+(R('_dsl.py')+'\n'+(R('_props.py') if n not in ('bhai','saree') else '') if '\nS(0' in '\n'+R('_'+n+'.py') else '')+R('_'+n+'.py')+"\n"+R('_main.py'))
+    open(D+n+'.py','w').write(p+f"\nSKIP=(); LOWCAP=(); DUR={dur}\n"+R('_hl_common.py').replace("if w['line'] == ln]:","if w['line'] == ln and w['r'] != '_']:")+h+ja+b+R('_fam.py')+(R('_dsl.py')+'\n'+(R('_props.py')+('\n'+R('_props2.py') if n not in ('dost','sheru','kumbh','narad','hanu','kunti','karna','kteas') else '') if n not in ('bhai','saree') else '') if '\nS(0' in '\n'+R('_'+n+'.py') else '')+R('_'+n+'.py')+"\n"+R('_main.py'))
 fam('papa',108.0); fam('dadi',116.6)
 
 def land(f):

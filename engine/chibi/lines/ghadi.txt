@@ -1,0 +1,14 @@
+00|Achird|N|.8|हमारे घर की घड़ी, हमेशा दस मिनट पीछे रहती थी। और दादाजी, उसे… ठीक नहीं करने देते थे।|Hamare ghar ki ghadi hamesha das minute peechhe rehti thi aur Dadaji use theek nahi karne dete the
+01|Achird|N|.6|हर छुट्टी में, मैं गाँव जाता था। और हर बार, मेरी बस होती थी… शाम पाँच बजे।|Har chhutti mein main gaon jaata tha aur har baar meri bus hoti thi shaam paanch baje
+02|Rasalgethi|D|.7|अभी तो बहुत टाइम है। बैठ… एक कप चाय, और पी ले।|Abhi toh bahut time hai baith ek cup chai aur pi le
+03|Achird|N|.7|और हर बार, मैं भागते भागते बस पकड़ता। दादाजी, दूर तक… हाथ हिलाते रहते।|Aur har baar main bhaagte bhaagte bus pakadta Dadaji door tak haath hilaate rehte
+04|Achird|N|1.0|फिर नौकरी लगी। छुट्टियाँ, कम हो गईं। और एक दिन… चाय पिलाने वाला, नहीं रहा।|Phir naukri lagi chhuttiyan kam ho gayi aur ek din chai pilaane waala nahi raha
+05|Achird|N|.8|घर ख़ाली करते हुए, मैंने वो घड़ी उतारी। पीछे, एक पर्ची चिपकी थी। उनकी लिखावट में…|Ghar khaali karte hue maine wo ghadi utaari peechhe ek parchi chipki thi unki likhawat mein
+06|Rasalgethi|D|1.3|दस मिनट और… पोते के साथ।|Das minute aur pote ke saath
+07|Achird|N|1.0|वो घड़ी… ख़राब नहीं थी।|Wo ghadi kharaab nahi thi
+08|Achird|N|.6|जब कृष्ण, वृंदावन छोड़कर जा रहे थे… तो गोपियाँ, रथ को देखकर रो पड़ी थीं।|Jab Krishna Vrindavan chhodkar ja rahe the toh gopiyan rath ko dekhkar ro padi thi
+09|Vindemiatrix|U|1.1|अहो विधातस्तव, न क्वचिद् दया। हे विधाता, तुझे ज़रा भी दया नहीं? पहले मिलाता है… फिर, दूर कर देता है।|_ _ _ _ _ He Vidhaata tujhe zara bhi daya nahi? pehle milaata hai phir door kar deta hai
+10|Achird|N|1.0|और वो वहीं खड़ी रहीं… जब तक, रथ की धूल भी, दिखनी बंद नहीं हो गई।|Aur wo wahin khadi rahi jab tak rath ki dhool bhi dikhni band nahi ho gayi
+11|Achird|N|.8|आज, मेरे घर की घड़ी भी… दस मिनट पीछे है।|Aaj mere ghar ki ghadi bhi das minute peechhe hai
+12|Achird|N|.8|इस बार घर जाएँ, तो उठने से पहले… दस मिनट, और बैठिएगा।|Is baar ghar jaayein toh uthne se pehle das minute aur baithiyega
+13|Achird|N|2.8|और ये उसे भेजिए… जो हर बार कहता है, जल्दी में हूँ।|Aur ye use bhejiye jo har baar kehta hai jaldi mein hoon

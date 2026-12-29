@@ -1,0 +1,13 @@
+00|Achird|N|.7|मेरी पत्नी, रोज़ मेरे टिफ़िन में… एक रोटी कम रखती थी। और मुझे लगा, वो कंजूस है।|Meri patni roz mere tiffin mein ek roti kam rakhti thi aur mujhe laga wo kanjoos hai
+01|Achird|N|.5|मुझे तीन चाहिए होती थीं। मिलती थीं, दो। मैं रोज़ कहता।|Mujhe teen chahiye hoti thi milti thi do main roz kehta
+02|Sulafat|W|.6|अरे… कल रख दूँगी।|Are kal rakh doongi
+03|Achird|N|.6|पर वो कल, कभी नहीं आया। और मैं हर शाम… भूखा घर पहुँचता।|Par wo kal kabhi nahi aaya aur main har shaam bhookha ghar pahunchta
+04|Achird|S|.6|एक रोटी में, ऐसा क्या बचा लेती हो?|Ek roti mein aisa kya bacha leti ho?
+05|Sulafat|W|1.1|तुम्हें।|Tumhein
+06|Sulafat|W|1.0|पेट भरा होता, तो तुम आते ही सो जाते। भूखे आते हो… तो हम, साथ में खाते हैं।|Pet bhara hota toh tum aate hi so jaate bhookhe aate ho toh hum saath mein khaate hain
+07|Achird|N|.9|मैं चुप हो गया। पूरे दिन में, वही बीस मिनट थे… जब हम दोनों, एक साथ बैठते थे।|Main chup ho gaya poore din mein wahi bees minute the jab hum dono ek saath baithte the
+08|Achird|N|.6|राम ने भी, सीता को रोका था। वन में, काँटे हैं। भूख है। तुम, महल में रहो।|Ram ne bhi Sita ko roka tha van mein kaante hain bhookh hai tum mahal mein raho
+09|Vindemiatrix|U|1.2|यः त्वया सह, स स्वर्गः। निरयः, यः त्वया विना। आपके साथ, वन भी स्वर्ग है। आपके बिना… महल भी नर्क।|_ _ _ _ _ _ _ _ _ Aapke saath van bhi swarg hai aapke bina mahal bhi nark
+10|Achird|N|.8|सीता ने, महल नहीं चुना। साथ चुना।|Sita ne mahal nahi chuna saath chuna
+11|Achird|N|.8|अब मैं ख़ुद कहता हूँ… सुनो, आज भी एक कम रखना।|Ab main khud kehta hoon suno aaj bhi ek kam rakhna
+12|Achird|N|2.8|ये उसे भेजिए… जो आपके बिना, खाना नहीं खाता।|Ye use bhejiye jo aapke bina khaana nahi khaata

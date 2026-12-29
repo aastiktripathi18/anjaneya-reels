@@ -1,0 +1,15 @@
+00|Achird|N|.7|मेरे नंबर आए थे बानवे। और मैंने ख़ुद जाकर कहा… सर, मुझे ज़ीरो दे दीजिए।|Mere number aaye the baanve aur maine khud jaakar kaha Sir mujhe zero de dijiye
+01|Achird|N|.6|पहली बार, पूरी क्लास में सबसे ज़्यादा नंबर आए थे। पापा ने, पूरे मोहल्ले में मिठाई बाँट दी।|Pehli baar poori class mein sabse zyada number aaye the Papa ne poore mohalle mein mithai baant di
+02|Achird|N|.8|बस एक बात, किसी को पता नहीं थी। मैंने… नक़ल की थी।|Bas ek baat kisi ko pata nahi thi maine nakal ki thi
+03|Achird|N|.6|तीन रात, नींद नहीं आई। चौथे दिन, मैं स्टाफ़ रूम के बाहर खड़ा था।|Teen raat neend nahi aayi chauthe din main staff room ke baahar khada tha
+04|Puck|S|.7|सर… ये बानवे, झूठे हैं।|Sir ye baanve jhoothe hain
+05|Achird|N|1.0|मास्टर जी ने, लाल पेन उठाया। और बानवे काटकर… ज़ीरो लिख दिया।|Master ji ne laal pen uthaya aur baanve kaatkar zero likh diya
+06|Achird|N|.6|फिर उन्होंने मुझे, एक कहानी सुनाई।|Phir unhone mujhe ek kahani sunayi
+07|Achird|N|.6|एक लड़का था, सत्यकाम। वो पढ़ने गया, तो गुरु ने पूछा… बेटा, तुम किस कुल के हो?|Ek ladka tha Satyakaam wo padhne gaya toh Guru ne poochha beta tum kis kul ke ho?
+08|Achird|N|.6|वो चाहता, तो कोई भी बड़ा नाम बोल देता। पर उसने, सच बोला।|Wo chaahta toh koi bhi bada naam bol deta par usne sach bola
+09|Puck|A|1.0|मुझे नहीं पता, मेरे पिता कौन हैं। मैं बस… अपनी माँ जबाला का बेटा हूँ।|Mujhe nahi pata mere pita kaun hain main bas apni Maa Jabala ka beta hoon
+10|Charon|R|1.2|न सत्यादगाः। तुम, सच से नहीं हटे। आओ… आज से, मैं तुम्हें पढ़ाऊँगा।|_ _ Tum sach se nahi hate aao aaj se main tumhein padhaunga
+11|Achird|N|.6|मास्टर जी ने, कॉपी लौटा दी। ज़ीरो के नीचे, छोटे अक्षरों में लिखा था…|Master ji ne copy lauta di zero ke neeche chhote aksharon mein likha tha
+12|Rasalgethi|T|1.2|गणित में शून्य। हिम्मत में… सौ में से सौ।|Ganit mein shoonya himmat mein sau mein se sau
+13|Achird|N|.8|वो कॉपी, आज भी मेरी दुकान में… फ़्रेम करके लगी है।|Wo copy aaj bhi meri dukaan mein frame karke lagi hai
+14|Achird|N|2.8|ये उस टीचर को भेजिए, जिसने आपको नंबर से ज़्यादा… इंसान बनाया।|Ye us teacher ko bhejiye jisne aapko number se zyada insaan banaya

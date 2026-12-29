@@ -1,0 +1,15 @@
+00|Sulafat|N|.6|शादी के अगले ही दिन, सास ने मुझसे… रसोई की चाबी छीन ली।|Shaadi ke agle hi din saas ne mujhse rasoi ki chaabi chheen li
+01|Gacrux|M|.8|इस रसोई में, मेरी इजाज़त के बिना… पैर मत रखना।|Is rasoi mein meri ijaazat ke bina pair mat rakhna
+02|Sulafat|N|.7|मैं कमरे में जाकर, बहुत रोई। माँ ने, सब कुछ सिखाकर भेजा था… और यहाँ, चूल्हा छूने की भी मनाही।|Main kamre mein jaakar bahut royi Maa ne sab kuchh sikhakar bheja tha aur yahan choolha chhoone ki bhi manaahi
+03|Sulafat|N|.6|फिर रात को, दरवाज़े पर दस्तक हुई। उनके हाथ में… मेरी पुरानी किताबें थीं।|Phir raat ko darwaaze par dastak hui unke haath mein meri purani kitaabein thi
+04|Gacrux|M|1.0|तेरी परीक्षा में, छह महीने बचे हैं। रसोई मेरी… पढ़ाई तेरी।|Teri pariksha mein chhah mahine bache hain rasoi meri padhai teri
+05|Sulafat|N|.6|और मुझे, माता कौशल्या याद आ गईं।|Aur mujhe Mata Kaushalya yaad aa gayi
+06|Sulafat|N|.6|जब सीता वन जाने लगीं… तो कौशल्या का, दिल बैठ गया।|Jab Sita van jaane lagi toh Kaushalya ka dil baith gaya
+07|Vindemiatrix|U|1.2|जिअनमूरि जिमि जोगवत रहऊँ। दीप बाति नहिं टारन कहऊँ। मैंने उसे, संजीवनी की तरह सँभाला। दीये की बत्ती तक… हटाने को नहीं कहा।|_ _ _ _ _ _ _ _ _ Maine use sanjeevani ki tarah sambhaala diye ki batti tak hataane ko nahi kaha
+08|Sulafat|N|.7|छह महीने, मैं पढ़ती रही। और वो, रोज़ रात को… चाय रखकर, चुपचाप चली जातीं।|Chhah mahine main padhti rahi aur wo roz raat ko chai rakhkar chupchaap chali jaati
+09|Sulafat|N|.6|जिस दिन नौकरी का लेटर आया, उन्होंने अपने पल्लू से… वही चाबी खोली।|Jis din naukri ka letter aaya unhone apne pallu se wahi chaabi kholi
+10|Gacrux|M|.8|ले। अब ये रसोई… हम दोनों की है।|Le ab ye rasoi hum dono ki hai
+11|Sulafat|N|.5|मैंने कहा, माँ… आज खाना, मैं बनाऊँगी। वो हँसकर बोलीं…|Maine kaha Maa aaj khaana main banaungi wo hanskar boli
+12|Gacrux|M|1.0|नमक… देखकर डालना।|Namak dekhkar daalna
+13|Sulafat|N|.8|बहू को बेटी कहना, आसान है। उसके सपने सँभालना… मुश्किल।|Bahu ko beti kehna aasaan hai uske sapne sambhaalna mushkil
+14|Sulafat|N|2.8|ये, अपनी सास को भेजिए। या उस बहू को… जिसकी किताबें, आज भी बंद पड़ी हैं।|Ye apni saas ko bhejiye ya us bahu ko jiski kitaabein aaj bhi band padi hain
