@@ -1,0 +1,1 @@
+    if kind == 'hook': cam(c, 540, 1200, 1.12 * z); home(c, t); u = sm((t - .2) / 1.1); put(c, 330, woman, t, bl(ex(look=(.7, .7), blush=.5), t), dict(armL=-.3, armR=-.9 + .3 * u, shake=1), 'dadi', s=1.1); table(c, 40, 1040, 1490); sthali(c, 300, 1474, .95); sthali(c, lerp(560, 780, u), 1474 - 40 * math.sin(u * math.pi), .95, 0)

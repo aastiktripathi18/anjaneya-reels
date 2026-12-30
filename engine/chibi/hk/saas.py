@@ -1,0 +1,5 @@
+bahur_ = lambda c, t, e, pose=None: CAST["bahur"][0](c, t, e, pose, *CAST["bahur"][1])
+def chhin(c, t, k, t0): u = out3(at_(t, .38, .58)); x = lerp(585, 492, u) + (9 * math.sin(t * 50) if t < .38 else 0); y = 1300 - 175 * u; chaabi(c, x, y, 1.0, .2 - .5 * u, t); burst(c, 545, 1310, at_(t, .4, .75), '#FFF3B0', 60, 190, 10, 12)
+S(0, 'rasoi', 1185, 1.5, [], post=lambda c, t, k, t0: (shake_(c, t, .4, 10, .3), put(c, 330, CAST['saas'][0], t, bl(ex(brow=.9, mouth='flat', look=(.7, .2)), t), dict(armL=.2, armR=lerp(-1.3, -2.15, out3(at_(t, .38, .58)))), *CAST['saas'][1], s=1.22), put(c, 775, bahur_, t, ex(eyes='wide', mouth='o', brow=-.9, look=(-.7, .1), tears=.6 * (t > .7)), dict(armL=1.2 if t < 1.1 else .6, armR=-.3), s=1.18), chhin(c, t, k, t0)), pill=[('Chaabi kyun chheeni?!', 76, 330)], still=1)
+S(w(0, 5) - .1, 'rasoi', 1160, 1.85, [A('saas', 540, 'angry', look=(.4, 0), pose=dict(armR=-2.2))], post=lambda c, t, k, t0: chaabi(c, 742, 1150, .8, .1, t), pill=[('Chaabi kyun chheeni?!', 76, 330)], still=1)
+KEEP = w(0, 8) - .1; FX_ += [(.33, 'whoosh', -13), (.42, 'jingle', -15)]

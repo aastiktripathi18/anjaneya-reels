@@ -1,0 +1,5 @@
+    if kind == 'hook':  # HOOK2
+        cam(c, 540, 1200, 1.12 * z); home(c, t); u = sm((t - .25) / .7); gh = sm((t - 1.0) / .7)
+        if gh > 0:
+            c.push_group(); c.save(); put(c, 790, son, t, ex(eyes='happy', mouth='grin', blush=.6), s=1.12); c.restore(); c.pop_group_to_source(); c.paint_with_alpha(gh * (.34 + .12 * math.sin(t * 5)))
+        put(c, 320, woman, t, bl(ex(look=(.8, .1), blush=.7, mouth='grin' if t > .9 else 'smile', eyes='happy' if 1.6 < t < 2.6 else 'open'), t), dict(armL=-.3, armR=-1.5 + .5 * math.sin(t * 6) * (t > .9), shake=1), 'dadi', s=1.25); table(c, 40, 1040, 1490); sthali(c, 290, 1474, .95); sthali(c, lerp(470, 780, u), 1474 - 40 * math.sin(u * math.pi), 1.0, 0)

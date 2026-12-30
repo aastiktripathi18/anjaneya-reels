@@ -1,0 +1,6 @@
+DADAS = "#D9A273"
+def ulta(c, t, k, t0):
+    mm = 60 - 20 * at_(t, .3, 1.35); glow(c, 410, 1090, 520, '#FFE9B0', .5); ghadip(c, 410, 1095, 200, 4, mm, t); a = mm / 60 * math.tau - math.pi / 2; r_ = 150; hx, hy = 410 + math.cos(a) * r_, 1095 + math.sin(a) * r_; ln(c, [(700, 1330), (hx + 14, hy + 10)], INK, 54); ln(c, [(700, 1330), (hx + 14, hy + 10)], '#FBF6EA', 42); ell(c, hx, hy, 32, 30); fs(c, DADAS, 5)
+    b = -1.2 - 1.3 * at_(t, .3, 1.35); c.new_path(); c.arc_negative(410, 1095, 232, -math.pi / 2 + .1, -math.pi / 2 - 1.1 * at_(t, .3, 1.35) - .12); c.set_source_rgba(*rgb('#D2243E')); c.set_line_width(16); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke(); e_ = -math.pi / 2 - 1.1 * at_(t, .3, 1.35) - .12; tx, ty = 410 + 232 * math.cos(e_), 1095 + 232 * math.sin(e_); c.save(); c.translate(tx, ty); c.rotate(e_ - math.pi / 2); c.move_to(42, 0); c.line_to(-10, -32); c.line_to(-10, 32); c.close_path(); fs(c, '#D2243E', 4); c.restore()
+S(0, 'gharg', 1200, 1.2, [], post=lambda c, t, k, t0: (put(c, 770, CAST['dada'][0], t, ex(eyes='half' if t < 1.5 else 'happy', mouth='smile', brow=-.2, blush=.6, look=(-.8, -.3)), dict(armL=-.2, armR=.1), *CAST['dada'][1], s=1.35, y=1640), ulta(c, t, k, t0)), pill=[('Roz 10 minute peechhe?!', 70, 330)], still=1)
+KEEP = w(0, 4) - .1; FX_ += [(.3, 'ratchet', -11)]
