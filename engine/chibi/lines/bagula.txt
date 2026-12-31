@@ -1,0 +1,14 @@
+00|Achird|N|.7|उसने ग़ुस्से से ऊपर देखा… और पंछी, जलकर गिर गया।|Usne gusse se oopar dekha aur panchhi jalkar gir gaya
+01|Achird|N|.6|उसका नाम था कौशिक। बरसों की तपस्या। और अब उसे लगा… मुझसे बड़ा, कोई नहीं।|Uska naam tha Kaushik barson ki tapasya aur ab use laga mujhse bada koi nahi
+02|Achird|N|.6|वो एक घर पर, भिक्षा माँगने गया। अंदर से आवाज़ आई… रुकिए, आती हूँ।|Wo ek ghar par bhiksha maangne gaya andar se aawaaz aayi rukiye aati hoon
+03|Achird|N|.6|वो औरत, अपने थके हुए पति को खाना परोस रही थी। कौशिक खड़ा रहा। ग़ुस्सा… बढ़ता गया।|Wo aurat apne thake hue pati ko khaana paros rahi thi Kaushik khada raha gussa badhta gaya
+04|Puck|K|.6|तुम जानती नहीं, मैं कौन हूँ?|Tum jaanti nahi main kaun hoon?
+05|Sulafat|W|1.0|जानती हूँ। पर मैं… वो बगुला नहीं हूँ, जो आपकी आँखों से जल जाऊँ।|Jaanti hoon par main wo bagula nahi hoon jo aapki aankhon se jal jaaun
+06|Achird|N|.7|कौशिक के पैर काँप गए। जंगल की वो बात… इसे कैसे पता?|Kaushik ke pair kaamp gaye jungle ki wo baat ise kaise pata?
+07|Sulafat|W|.8|क्रोधः शत्रुः, शरीरस्थो मनुष्याणाम्। इंसान का सबसे बड़ा दुश्मन, उसके अंदर रहता है। ग़ुस्सा।|_ _ _ _ Insaan ka sabse bada dushman uske andar rehta hai gussa
+08|Sulafat|W|1.1|आपने, जंगल में तप किया। मैंने रोज़… इस रसोई में।|Aapne jungle mein tap kiya maine roz is rasoi mein
+09|Achird|N|.6|मैंने ये कहानी पढ़ी… और किताब बंद कर दी।|Maine ye kahani padhi aur kitaab band kar di
+10|Achird|N|.9|रसोई में माँ थी। सुबह पाँच बजे से, सबका खाना। और मैंने अभी अभी… नमक कम है, कहकर चिल्लाया था।|Rasoi mein Maa thi subah paanch baje se sabka khaana aur maine abhi abhi namak kam hai kehkar chillaya tha
+11|Achird|N|.7|मैं गया। पानी का गिलास दिया। और कहा… माँ, बैठ जाओ।|Main gaya paani ka gilaas diya aur kaha Maa baith jaao
+12|Sulafat|M|1.1|आज सूरज… पश्चिम से निकला है क्या?|Aaj sooraj pashchim se nikla hai kya?
+13|Achird|N|2.8|ये उसे भेजिए, जिसका तप… कोई देखता नहीं।|Ye use bhejiye jiska tap koi dekhta nahi

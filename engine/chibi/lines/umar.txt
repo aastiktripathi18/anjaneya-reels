@@ -1,0 +1,16 @@
+00|Achird|N|.7|उसने यमराज से कहा… मेरी आधी उम्र, उसे दे दो।|Usne Yamraj se kaha meri aadhi umar use de do
+01|Achird|N|.6|दादाजी, हर चीज़ आधी करते थे। आधी रोटी। आधी चाय। आधा अमरूद।|Dadaji har cheez aadhi karte the aadhi roti aadhi chai aadha amrood
+02|Achird|N|.6|और दूसरा आधा… दादी की थाली में रख देते।|Aur doosra aadha Dadi ki thaali mein rakh dete
+03|Achird|N|.6|मैं हँसता था। दादाजी, पूरा क्यों नहीं खाते?|Main hansta tha Dadaji poora kyun nahi khaate?
+04|Rasalgethi|D|.7|बेटा, एक ऋषि थे… रुरु। उन्होंने तो, अपनी उम्र भी आधी कर दी थी।|Beta ek rishi the Ruru unhone toh apni umar bhi aadhi kar di thi
+05|Achird|N|.8|रुरु की शादी होने वाली थी, प्रमद्वरा से। और शादी से पहले… उसे साँप ने काट लिया।|Ruru ki shaadi hone waali thi Pramadvara se aur shaadi se pehle use saanp ne kaat liya
+06|Achird|N|.6|सब रो रहे थे। रुरु, जंगल में जाकर चिल्लाया… उसे लौटा दो।|Sab ro rahe the Ruru jungle mein jaakar chillaya use lauta do
+07|Achird|N|.6|तब एक देवदूत आया। बोला, उसकी उम्र ख़त्म हो चुकी है। पर… एक रास्ता है।|Tab ek devdoot aaya bola uski umar khatm ho chuki hai par ek raasta hai
+08|Charon|Y|.7|अपनी आधी उम्र… उसे दे दो।|Apni aadhi umar use de do
+09|Puck|R|1.0|आयुषोऽर्धं प्रयच्छामि। दे दी। मेरी आधी उम्र… उसकी।|_ _ De di meri aadhi umar uski
+10|Achird|N|1.0|उसने एक पल भी नहीं सोचा। और प्रमद्वरा ऐसे उठी… जैसे नींद से जागी हो।|Usne ek pal bhi nahi socha aur Pramadvara aise uthi jaise neend se jaagi ho
+11|Achird|N|.6|मैंने पूछा… दादाजी, आपने दादी को क्या दिया?|Maine poochha Dadaji aapne Dadi ko kya diya?
+12|Rasalgethi|D|.8|कुछ नहीं बेटा। बस… पचास साल से, सब आधा आधा किया है।|Kuchh nahi beta bas pachaas saal se sab aadha aadha kiya hai
+13|Achird|N|.5|पीछे से, दादी की आवाज़ आई।|Peechhe se Dadi ki aawaaz aayi
+14|Gacrux|B|1.2|झूठ। बड़ा वाला आधा… हमेशा मुझे दिया।|Jhooth bada waala aadha hamesha mujhe diya
+15|Achird|N|2.8|ये उसे भेजिए, जिसके साथ आप… सब आधा आधा करना चाहते हैं।|Ye use bhejiye jiske saath aap sab aadha aadha karna chahte hain

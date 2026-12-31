@@ -1,0 +1,15 @@
+00|Achird|N|.7|पेड़ सूख गया। सारे पंछी उड़ गए। बस एक तोता… नहीं गया।|Ped sookh gaya saare panchhi ud gaye bas ek tota nahi gaya
+01|Achird|N|.6|मैं पापा को, शहर ले जाने आया था। गाँव का घर, अब टूट रहा था।|Main Papa ko shehar le jaane aaya tha gaon ka ghar ab toot raha tha
+02|Achird|S|.7|पापा, यहाँ अब… बचा ही क्या है?|Papa yahan ab bacha hi kya hai?
+03|Achird|N|.8|पापा कुछ नहीं बोले। बस, आँगन के सूखे पेड़ को देखते रहे।|Papa kuchh nahi bole bas aangan ke sookhe ped ko dekhte rahe
+04|Rasalgethi|P|.6|बेटा, महाभारत में… एक तोता था।|Beta Mahabharat mein ek tota tha
+05|Achird|N|.6|एक शिकारी का ज़हरीला तीर, पेड़ को लग गया। पेड़ सूखने लगा। फल गए। पत्ते गए। पंछी गए।|Ek shikaari ka zehreela teer ped ko lag gaya ped sookhne laga phal gaye patte gaye panchhi gaye
+06|Achird|N|.8|पर तोता, वहीं बैठा रहा। भूखा। चुपचाप। पेड़ के साथ… वो भी सूखने लगा।|Par tota wahin baitha raha bhookha chupchaap ped ke saath wo bhi sookhne laga
+07|Achird|N|.6|तब इंद्र आए। उन्होंने पूछा… जंगल में इतने हरे पेड़ हैं। तुम यहाँ, क्यों बैठे हो?|Tab Indra aaye unhone poochha jungle mein itne hare ped hain tum yahan kyun baithe ho?
+08|Puck|T|.8|मैं यहीं पैदा हुआ। इसी ने मुझे पाला। इसी ने छुपाया। अब ये सूख गया… तो मैं उड़ जाऊँ?|Main yahin paida hua isi ne mujhe paala isi ne chhupaya ab ye sookh gaya toh main ud jaaun?
+09|Charon|R|1.0|न जहाति शुको वासं, तस्य भक्त्या वनस्पतेः।|_ _ _ _ _ _ _
+10|Achird|N|.7|इंद्र ने कहा, वर माँगो। तोते ने अपने लिए, कुछ नहीं माँगा। बोला… इस पेड़ को, फिर से हरा कर दो।|Indra ne kaha var maango tote ne apne liye kuchh nahi maanga bola is ped ko phir se hara kar do
+11|Achird|N|1.0|और पेड़… फिर से हरा हो गया।|Aur ped phir se hara ho gaya
+12|Achird|N|1.0|पापा ने आँगन की दीवार छुई। बोले… ये घर नहीं है बेटा। मेरा पेड़ है।|Papa ne aangan ki deewaar chhui bole ye ghar nahi hai beta mera ped hai
+13|Achird|N|.9|उस दिन मैं, पापा को शहर नहीं ले गया। मैंने… घर की छत ठीक करवाई।|Us din main Papa ko shehar nahi le gaya maine ghar ki chhat theek karwaai
+14|Achird|N|2.8|ये उसे भेजिए, जिसके माँ पापा आज भी… पुराने घर में हैं।|Ye use bhejiye jiske Maa Papa aaj bhi puraane ghar mein hain

@@ -1,0 +1,15 @@
+00|Achird|N|.7|आधा सोने का नेवला, राजा के यज्ञ में आया… और हँस पड़ा।|Aadha sone ka nevla Raja ke yagya mein aaya aur hans pada
+01|Achird|N|.6|दीदी की शादी में, सबने बड़े लिफ़ाफ़े दिए। पाँच हज़ार। दस हज़ार।|Didi ki shaadi mein sabne bade lifaafe diye paanch hazaar das hazaar
+02|Achird|N|.6|और घर में काम करने वाली, शांता मौसी ने… एक सौ एक रुपये।|Aur ghar mein kaam karne waali Shanta Mausi ne ek sau ek rupaye
+03|Achird|N|1.0|किसी ने धीरे से कहा, बस इतना? मौसी ने… सुन लिया।|Kisi ne dheere se kaha bas itna? Mausi ne sun liya
+04|Achird|N|.6|तब दादी ने, सबके सामने कहा… बैठो। एक कहानी सुनो।|Tab Dadi ne sabke saamne kaha baitho ek kahani suno
+05|Achird|N|.5|युधिष्ठिर ने, बहुत बड़ा यज्ञ किया। सोना, गायें, करोड़ों का दान। तभी वो नेवला बोला…|Yudhishthir ne bahut bada yagya kiya sona gaayein karodon ka daan tabhi wo nevla bola
+06|Puck|V|.9|सक्तुप्रस्थेन वो नायं, यज्ञस्तुल्यो नराधिपाः। ये यज्ञ… एक मुट्ठी सत्तू के, बराबर भी नहीं।|_ _ _ _ _ Ye yagya ek mutthi sattu ke baraabar bhi nahi
+07|Achird|N|.6|अकाल में, एक ग़रीब परिवार को, थोड़ा सा सत्तू मिला। चार लोग। चार हिस्से।|Akaal mein ek gareeb parivaar ko thoda sa sattu mila chaar log chaar hisse
+08|Achird|N|.7|तभी, एक भूखा मेहमान आ गया। पहले पिता ने अपना हिस्सा दिया। फिर माँ ने। फिर बेटे ने। फिर बहू ने।|Tabhi ek bhookha mehmaan aa gaya pehle pita ne apna hissa diya phir Maa ne phir bete ne phir bahu ne
+09|Achird|N|.8|चारों भूखे रहे। पर चेहरे पर… शिकायत नहीं थी।|Chaaron bhookhe rahe par chehre par shikaayat nahi thi
+10|Puck|V|1.1|मैं, वहाँ गिरे दानों पर लेटा… और आधा सोने का हो गया। तब से, हर बड़े दान में लोटता हूँ। बाक़ी आधा… आज तक नहीं हुआ।|Main wahan gire daanon par leta aur aadha sone ka ho gaya tab se har bade daan mein lotta hoon baaki aadha aaj tak nahi hua
+11|Achird|N|.7|हॉल में, सन्नाटा था।|Hall mein sannaata tha
+12|Achird|N|.6|दीदी उठी। उसने सारे लिफ़ाफ़ों में से… बस एक, अपने पर्स में रखा।|Didi uthi usne saare lifaafon mein se bas ek apne purse mein rakha
+13|Achird|N|1.2|एक सौ एक रुपये वाला।|Ek sau ek rupaye waala
+14|Achird|N|2.8|ये उसे भेजिए, जो कम देकर भी… सब कुछ दे देता है।|Ye use bhejiye jo kam dekar bhi sab kuchh de deta hai

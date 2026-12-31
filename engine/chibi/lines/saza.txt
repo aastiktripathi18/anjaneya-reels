@@ -1,0 +1,15 @@
+00|Achird|N|.7|यमराज को भी, एक बार सज़ा मिली थी। और सज़ा देने वाला… एक ऋषि था।|Yamraj ko bhi ek baar saza mili thi aur saza dene waala ek rishi tha
+01|Achird|N|.6|मेरे बेटे ने, मेरा लैपटॉप गिरा दिया। वो, सात साल का है।|Mere bete ne mera laptop gira diya wo saat saal ka hai
+02|Achird|N|.8|मैंने कहा… एक महीना, खेलना बंद। वो कुछ नहीं बोला। बस, काँपता रहा।|Maine kaha ek mahina khelna band wo kuchh nahi bola bas kaampta raha
+03|Achird|N|.6|उस रात पिताजी ने, मांडव्य ऋषि की कहानी सुनाई।|Us raat Pitaji ne Mandavya rishi ki kahani sunayi
+04|Achird|N|.7|चोर, चोरी का माल उनके आश्रम में छुपा गए। और राजा ने, बिना पूछे… ऋषि को ही सज़ा दे दी।|Chor chori ka maal unke aashram mein chhupa gaye aur Raja ne bina poochhe rishi ko hi saza de di
+05|Achird|N|.6|मांडव्य सीधे, यमराज के पास पहुँचे। पूछा… मेरा अपराध क्या था?|Mandavya seedhe Yamraj ke paas pahunche poochha mera apraadh kya tha?
+06|Charon|Y|.8|बचपन में तुमने… एक कीड़े को, तिनका चुभाया था।|Bachpan mein tumne ek keede ko tinka chubhaya tha
+07|Rasalgethi|R|.9|अल्पेऽपराधे विपुलो, मम दण्डस्त्वया कृतः। इतनी छोटी भूल… और इतनी बड़ी सज़ा?|_ _ _ _ _ Itni chhoti bhool aur itni badi saza?
+08|Rasalgethi|R|.8|मैं तो बच्चा था। बच्चे की भूल… पाप नहीं होती।|Main toh bachcha tha bachche ki bhool paap nahi hoti
+09|Achird|N|.6|और ऋषि ने, यमराज को शाप दिया। जाओ… धरती पर जन्म लो।|Aur rishi ne Yamraj ko shaap diya jaao dharti par janm lo
+10|Achird|N|1.1|वही यमराज, विदुर बनकर पैदा हुए। महाभारत के… सबसे न्यायप्रिय इंसान।|Wahi Yamraj Vidur bankar paida hue Mahabharat ke sabse nyaaypriya insaan
+11|Achird|N|.8|मैं उठा। बेटे के कमरे में गया। वो… सोया नहीं था।|Main utha bete ke kamre mein gaya wo soya nahi tha
+12|Leda|C|.8|पापा… मैंने जानबूझकर नहीं किया था।|Papa maine jaanboojhkar nahi kiya tha
+13|Achird|P|1.0|मुझे पता है बेटा। सज़ा कैंसिल। अब… लैपटॉप ठीक करने चलें?|Mujhe pata hai beta saza cancel ab laptop theek karne chalein?
+14|Achird|N|2.8|ग़लती छोटी हो… तो सज़ा भी छोटी रखिए। ये, हर माँ बाप को भेजिए।|Galti chhoti ho toh saza bhi chhoti rakhiye ye har Maa baap ko bhejiye

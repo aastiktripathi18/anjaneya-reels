@@ -1,0 +1,15 @@
+00|Achird|N|.7|स्वर्ग की गाड़ी, दरवाज़े पर खड़ी थी। और उसने पूछा… वहाँ, कमी क्या है?|Swarg ki gaadi darwaaze par khadi thi aur usne poochha wahan kami kya hai?
+01|Achird|N|.6|मुझे ऑफ़र मिला था। विदेश। तीन गुना सैलरी। घर में, सब नाच रहे थे।|Mujhe offer mila tha videsh teen guna salary ghar mein sab naach rahe the
+02|Achird|N|.6|मैंने माँ से कहा… देखो माँ, स्वर्ग मिल गया।|Maine Maa se kaha dekho Maa swarg mil gaya
+03|Sulafat|M|.8|अच्छा है बेटा। बस एक बात पूछ लेना। वहाँ… कमी क्या है?|Achha hai beta bas ek baat poochh lena wahan kami kya hai?
+04|Achird|N|.6|फिर माँ ने, मुद्गल ऋषि की कहानी सुनाई।|Phir Maa ne Mudgal rishi ki kahani sunayi
+05|Achird|N|.6|मुद्गल, खेत में गिरे दाने चुनकर पेट भरते थे। और जो मिलता… पहले मेहमान को खिलाते।|Mudgal khet mein gire daane chunkar pet bharte the aur jo milta pehle mehmaan ko khilaate
+06|Achird|N|.6|देवता ख़ुश हुए। हंसों वाला विमान भेज दिया। चलिए… स्वर्ग चलिए।|Devta khush hue hanson waala vimaan bhej diya chaliye swarg chaliye
+07|Achird|N|.8|मुद्गल ने कहा… पहले, वहाँ की कमियाँ बताओ।|Mudgal ne kaha pehle wahan ki kamiyaan batao
+08|Achird|N|.5|देवदूत चौंक गया। पर… सच बोला।|Devdoot chaunk gaya par sach bola
+09|Charon|Y|.8|वहाँ सब मिलेगा। पर नया कुछ, कमा नहीं पाओगे। और एक दिन… लौटना पड़ेगा।|Wahan sab milega par naya kuchh kama nahi paoge aur ek din lautna padega
+10|Rasalgethi|G|.7|फिर तो, रहने दो भाई। मैं… यहीं ठीक हूँ।|Phir toh rehne do bhai main yahin theek hoon
+11|Achird|N|1.0|और वो, मुस्कुराते हुए… अपने खेत लौट गए।|Aur wo muskuraate hue apne khet laut gaye
+12|Achird|N|.9|मैंने उस रात, काग़ज़ पर लिखा। सैलरी, तीन गुना। माँ के साथ खाना… ज़ीरो।|Maine us raat kaagaz par likha salary teen guna Maa ke saath khaana zero
+13|Achird|N|1.1|मैं गया। पर लौटने की तारीख़… माँ के कैलेंडर पर, लिखकर गया।|Main gaya par lautne ki taareekh Maa ke calendar par likhkar gaya
+14|Achird|N|2.8|ये उस दोस्त को भेजिए, जिसे अभी अभी… बड़ा ऑफ़र मिला है।|Ye us dost ko bhejiye jise abhi abhi bada offer mila hai

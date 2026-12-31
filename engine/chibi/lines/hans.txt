@@ -1,0 +1,15 @@
+00|Achird|N|.7|दो हंस, राजा की बुराई कर रहे थे। और राजा… सुन रहा था।|Do hans Raja ki buraai kar rahe the aur Raja sun raha tha
+01|Achird|N|.6|राजा जानश्रुति। जिसने हर गाँव में, भूखों के लिए रसोई खोली थी।|Raja Janashruti jisne har gaon mein bhookhon ke liye rasoi kholi thi
+02|Puck|H|.5|धीरे उड़ो। नीचे, महान राजा सो रहे हैं।|Dheere udo neeche mahaan Raja so rahe hain
+03|Charon|J|.8|महान? उस गाड़ीवाले रैक्व से… ज़्यादा?|Mahaan? us gaadiwaale Raikva se zyada?
+04|Achird|N|.6|राजा को, रात भर नींद नहीं आई। कौन है… ये गाड़ीवाला?|Raja ko raat bhar neend nahi aayi kaun hai ye gaadiwaala?
+05|Achird|N|.7|सिपाही, महलों में ढूँढते रहे। वो मिला… एक बैलगाड़ी के नीचे। ज़मीन पर बैठा।|Sipaahi mahalon mein dhoondhte rahe wo mila ek bailgaadi ke neeche zameen par baitha
+06|Achird|N|.8|राजा सोना लाया, गायें लाया, रथ लाया। रैक्व ने… हाथ भी नहीं लगाया।|Raja sona laaya gaayein laaya rath laaya Raikva ne haath bhi nahi lagaya
+07|Achird|N|1.0|फिर राजा, मुकुट उतारकर, ज़मीन पर बैठ गया। और तब… रैक्व ने उसे ज्ञान दिया।|Phir Raja mukut utaarkar zameen par baith gaya aur tab Raikva ne use gyaan diya
+08|Achird|N|.6|ये कहानी पढ़कर, मुझे हमारे चौकीदार याद आए। रामू काका।|Ye kahani padhkar mujhe hamare chaukidaar yaad aaye Ramu Kaka
+09|Achird|N|.8|बीस साल से, गेट खोलते हैं। और मुझे… उनका पूरा नाम भी नहीं पता था।|Bees saal se gate kholte hain aur mujhe unka poora naam bhi nahi pata tha
+10|Achird|N|.7|उस शाम, मैं दो चाय लेकर गया। और उनके पास… ज़मीन पर बैठ गया।|Us shaam main do chai lekar gaya aur unke paas zameen par baith gaya
+11|Achird|N|1.0|पता चला… उनकी तनख़्वाह से, मोहल्ले के चार बच्चे पढ़ते हैं।|Pata chala unki tankhwaah se mohalle ke chaar bachche padhte hain
+12|Achird|N|.6|बीस साल, मैं सोचता था… बड़ा आदमी, गाड़ी में बैठता है।|Bees saal main sochta tha bada aadmi gaadi mein baithta hai
+13|Achird|N|1.1|कभी कभी… वो, गेट खोलता है।|Kabhi kabhi wo gate kholta hai
+14|Achird|N|2.8|आज, किसी एक से… उसका पूरा नाम पूछिए। और ये, सबको भेजिए।|Aaj kisi ek se uska poora naam poochhiye aur ye sabko bhejiye
